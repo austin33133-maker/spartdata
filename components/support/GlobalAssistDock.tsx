@@ -72,7 +72,8 @@ export function GlobalAssistDock() {
   const hidden =
     pathname.startsWith("/login") ||
     pathname.startsWith("/register") ||
-    pathname.startsWith("/admin");
+    pathname.startsWith("/admin") ||
+    pathname.startsWith("/canvas");
 
   const inlineCompose = pathHasInlineCompose(pathname);
   const onCanvas = pathname.startsWith("/canvas");

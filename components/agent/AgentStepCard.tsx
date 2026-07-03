@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Check, Plus } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { FlowStep } from "@/lib/agent-canvas-flow";
@@ -41,8 +41,15 @@ export function AgentStepCard({
   const selected = answer?.optionId;
   const canNext = Boolean(selected || customText.trim());
 
+  useEffect(() => {
+    if (answer?.optionId || answer?.custom) return;
+    const rec = step.options.find((o) => o.recommended) ?? step.options[0];
+    if (rec) onSelect(rec.id);
+    // Auto-pick recommended so 「下一步」 is never stuck disabled on first paint.
+  }, [step.id, answer?.optionId, answer?.custom]);
+
   return (
-    <div className="agent-step-card">
+    <div className="agent-step-card relative z-10">
       <div className="agent-step-card-head">
         <div className="flex items-center gap-2">
           <span className="agent-step-card-icon">◎</span>
@@ -77,7 +84,8 @@ export function AgentStepCard({
                   setCustomText("");
                   setCustomOpen(false);
                 }}
-                className={cn("agent-step-option", active && "agent-step-option-active")}
+                onPointerDown={(e) => e.stopPropagation()}
+                className={cn("agent-step-option cursor-pointer", active && "agent-step-option-active")}
               >
                 <span className="agent-step-radio">{active && <Check className="h-3 w-3" />}</span>
                 <span className="min-w-0 flex-1 text-left">
@@ -125,7 +133,7 @@ export function AgentStepCard({
         />
       )}
 
-      <div className="agent-step-card-foot">
+      <div className="agent-step-card-foot sticky bottom-0 z-20 bg-white pt-4">
         <button type="button" className="agent-step-auto" onClick={onAutoDecide}>
           {t.agent.autoDecide}
         </button>

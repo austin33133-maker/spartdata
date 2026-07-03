@@ -2500,7 +2500,7 @@ html[lang="ja"] body {
   }
 
   .agent-agent-column-scroll {
-    @apply flex min-h-0 flex-1 flex-col overflow-y-auto;
+    @apply flex min-h-0 flex-1 flex-col overflow-y-auto overscroll-contain pb-2;
   }
 
   .agent-agent-column-compose {
@@ -2620,6 +2620,14 @@ html[lang="ja"] body {
   .agent-chat-panel-embedded {
     @apply pointer-events-auto relative top-auto right-auto z-auto flex min-h-0 w-full flex-1 translate-x-0 opacity-100;
     height: auto;
+  }
+
+  .agent-chat-panel-embedded .agent-step-card,
+  .agent-chat-panel-embedded .agent-step-option,
+  .agent-chat-panel-embedded .agent-step-btn-primary,
+  .agent-chat-panel-embedded .agent-step-btn-secondary,
+  .agent-chat-panel-embedded .agent-step-auto {
+    @apply pointer-events-auto;
   }
 
   .agent-chat-panel-overlay {
@@ -3046,7 +3054,7 @@ html[lang="ja"] body {
   }
 
   .agent-step-card {
-    @apply ml-12 rounded-[16px] bg-white p-5 shadow-[0_2px_16px_-4px_rgba(0,0,0,0.08)] ring-1 ring-[#ebebeb];
+    @apply relative z-10 ml-12 rounded-[16px] bg-white p-5 shadow-[0_2px_16px_-4px_rgba(0,0,0,0.08)] ring-1 ring-[#ebebeb];
   }
 
   .agent-step-card-head {
@@ -3094,7 +3102,7 @@ html[lang="ja"] body {
   }
 
   .agent-step-card-foot {
-    @apply mt-5 flex items-center justify-between gap-3 border-t border-[#f0f0f0] pt-4;
+    @apply mt-5 flex items-center justify-between gap-3 border-t border-[#f0f0f0];
   }
 
   .agent-step-auto {
