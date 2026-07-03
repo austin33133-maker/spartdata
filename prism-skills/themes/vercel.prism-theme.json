@@ -1,0 +1,23 @@
+{
+  "name": "Vercel",
+  "version": 1,
+  "mode": "dark",
+  "tokens": {
+    "accent": "#0070F3",
+    "accentHover": "#3291FF",
+    "background": "#000000",
+    "surface": "#111111",
+    "surfaceElevated": "#1A1A1A",
+    "border": "#333333",
+    "textPrimary": "#EDEDED",
+    "textSecondary": "#888888",
+    "tabActive": "#1A1A1A",
+    "tabInactive": "#000000",
+    "tabHover": "#141414",
+    "toolbar": "#000000",
+    "link": "#3291FF",
+    "selection": "#0070F333"
+  },
+  "chrome": { "frameColor": "#000000", "showAccentInTabStrip": true },
+  "meta": { "author": "Prism Design", "tags": ["designer", "dark", "minimal"] }
+}

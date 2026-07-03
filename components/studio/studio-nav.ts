@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { Bot, Home, ImageIcon, Plug } from "lucide-react";
+import { Bot, FolderOpen, Home, ImageIcon, Plug } from "lucide-react";
 import type { Translation } from "@/lib/i18n/types";
 
 export interface StudioNavItem {
@@ -37,6 +37,13 @@ export const STUDIO_NAV: StudioNavItem[] = [
     icon: Bot,
     badge: "Beta",
     match: (p) => p.startsWith("/canvas"),
+  },
+  {
+    id: "assets",
+    href: "/asset",
+    labelKey: "assets",
+    icon: FolderOpen,
+    match: (p) => p.startsWith("/asset"),
   },
   {
     id: "api",

@@ -50,6 +50,8 @@ export function getMessages(locale: LocaleCode): Translation {
     welcome: { ...en.welcome, ...localeMsg.welcome },
     home: { ...en.home, ...localeMsg.home },
     apps: { ...en.apps, ...localeMsg.apps },
+    agent: { ...en.agent, ...localeMsg.agent },
+    compose: { ...en.compose, ...localeMsg.compose },
   };
 }
 

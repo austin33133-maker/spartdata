@@ -1,0 +1,23 @@
+{
+  "name": "Figma",
+  "version": 1,
+  "mode": "dark",
+  "tokens": {
+    "accent": "#A259FF",
+    "accentHover": "#B47AFF",
+    "background": "#1E1E1E",
+    "surface": "#2C2C2C",
+    "surfaceElevated": "#383838",
+    "border": "#444444",
+    "textPrimary": "#FFFFFF",
+    "textSecondary": "#B3B3B3",
+    "tabActive": "#383838",
+    "tabInactive": "#1E1E1E",
+    "tabHover": "#333333",
+    "toolbar": "#1E1E1E",
+    "link": "#B47AFF",
+    "selection": "#A259FF33"
+  },
+  "chrome": { "frameColor": "#1E1E1E", "showAccentInTabStrip": true },
+  "meta": { "author": "Prism Design", "tags": ["designer", "dark", "ui"] }
+}

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Prism Designer</title>
+<style>
+  :root {
+    --bg: #0B0B0F; --surface: #16161A; --accent: #5E6AD2;
+    --text: #EEEEF0; --muted: #8A8F98; --border: #2E2E35;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", system-ui, sans-serif;
+    background: var(--bg); color: var(--text);
+    min-height: 100vh; display: flex; flex-direction: column; align-items: center;
+    padding: 40px 20px 48px;
+  }
+  .badge { font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+  h1 { font-size: 28px; font-weight: 700; margin-bottom: 4px; }
+  .tag { color: var(--muted); font-size: 13px; margin-bottom: 28px; text-align: center; }
+  .themes {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+    max-width: 640px; margin-bottom: 28px;
+  }
+  .chip {
+    padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--text); font-size: 12px; cursor: pointer;
+    transition: border-color .12s, transform .12s;
+  }
+  .chip:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .chip.active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .search { width: min(560px, 100%); display: flex; gap: 8px; margin-bottom: 32px; }
+  .search input {
+    flex: 1; background: var(--surface); border: 1px solid var(--border);
+    color: var(--text); border-radius: 10px; padding: 13px 16px; font-size: 14px; outline: none;
+  }
+  .search input:focus { border-color: var(--accent); }
+  .search button {
+    background: var(--accent); color: #fff; border: none; border-radius: 10px;
+    padding: 0 20px; font-weight: 600; cursor: pointer;
+  }
+  .grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 8px; width: min(680px, 100%);
+  }
+  a.card {
+    display: block; background: var(--surface); border: 1px solid var(--border);
+    border-radius: 10px; padding: 12px 14px; text-decoration: none; color: var(--text); font-size: 13px;
+  }
+  a.card:hover { border-color: var(--accent); }
+  a.card span { display: block; font-size: 10px; color: var(--muted); margin-top: 3px; font-family: monospace; }
+  .foot { margin-top: 28px; font-size: 10px; color: var(--muted); text-align: center; line-height: 1.7; }
+  .section-label { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 20px 0 10px; width: min(680px,100%); }
+</style>
+</head>
+<body>
+  <div class="badge" id="badge">Prism Browser</div>
+  <h1 id="headline">Prism</h1>
+  <p class="tag" id="tagline">Dev · Design · AI — pick your state</p>
+
+  <div class="themes" id="themeChips"></div>
+
+  <form class="search" onsubmit="go(event)">
+    <input id="q" placeholder="Search or URL..." autofocus />
+    <button type="submit">Go</button>
+  </form>
+
+  <p class="section-label">AI Tools</p>
+  <div class="grid">
+    <a class="card" href="https://www.spartdata.com">Spart Data<span>create</span></a>
+    <a class="card" href="http://localhost:3000/generate">Spart 生图<span>local</span></a>
+    <a class="card" href="https://chat.openai.com">ChatGPT</a>
+    <a class="card" href="https://claude.ai">Claude</a>
+    <a class="card" href="https://gemini.google.com">Gemini</a>
+    <a class="card" href="http://localhost:3000/console">Spart Console</a>
+  </div>
+
+  <p class="section-label">Design & Dev</p>
+  <div class="grid">
+    <a class="card" href="https://www.figma.com">Figma</a>
+    <a class="card" href="https://dribbble.com">Dribbble</a>
+    <a class="card" href="https://github.com">GitHub</a>
+    <a class="card" href="http://localhost:3000">Spart Local</a>
+  </div>
+
+  <p class="foot">Skills: dev-state · designer · sandbox · ai-dev · ai-user</p>
+
+  <script>
+    const PALETTES = {
+      energy:  { bg:"#1A0A2E", surface:"#2D1B4E", accent:"#FF2D95", text:"#FFFFFF", muted:"#C4B5FD", border:"#5A3D8A", tagline:"Play Your Energy" },
+      linear:  { bg:"#0B0B0F", surface:"#16161A", accent:"#5E6AD2", text:"#EEEEF0", muted:"#8A8F98", border:"#2E2E35", tagline:"Developer State" },
+      figma:   { bg:"#1E1E1E", surface:"#2C2C2C", accent:"#A259FF", text:"#FFFFFF", muted:"#B3B3B3", border:"#444444" },
+      stripe:  { bg:"#F6F9FC", surface:"#FFFFFF", accent:"#635BFF", text:"#0A2540", muted:"#425466", border:"#E3E8EE" },
+      monocle: { bg:"#F4F1EA", surface:"#FFFCF7", accent:"#C45C3E", text:"#2A2A28", muted:"#6B6560", border:"#E5DFD3" },
+      vercel:  { bg:"#000000", surface:"#111111", accent:"#0070F3", text:"#EDEDED", muted:"#888888", border:"#333333" },
+      aesop:   { bg:"#1A1A18", surface:"#252522", accent:"#C9A962", text:"#E8E6E1", muted:"#9C9890", border:"#3D3D38" },
+      arena:   { bg:"#FAFAFA", surface:"#FFFFFF", accent:"#4A90D9", text:"#4A4A4A", muted:"#8A8A8A", border:"#E8E8E8" },
+      apple:   { bg:"#1C1C1E", surface:"#2C2C2E", accent:"#0A84FF", text:"#F5F5F7", muted:"#98989D", border:"#48484A", tagline:"Designer State" }
+    };
+
+    function applyTheme(id) {
+      const p = PALETTES[id] || PALETTES.linear;
+      const r = document.documentElement.style;
+      r.setProperty("--bg", p.bg);
+      r.setProperty("--surface", p.surface);
+      r.setProperty("--accent", p.accent);
+      r.setProperty("--text", p.text);
+      r.setProperty("--muted", p.muted);
+      r.setProperty("--border", p.border);
+      if (p.tagline) document.getElementById("tagline").textContent = p.tagline;
+      document.querySelectorAll(".chip").forEach((c) => {
+        c.classList.toggle("active", c.dataset.theme === id);
+      });
+      if (typeof chrome !== "undefined" && chrome.runtime?.sendMessage) {
+        chrome.runtime.sendMessage({ type: "SET_THEME", key: id });
+      }
+    }
+
+    const chips = document.getElementById("themeChips");
+    Object.entries(PALETTES).forEach(([id, p]) => {
+      const el = document.createElement("button");
+      el.type = "button";
+      el.className = "chip";
+      el.dataset.theme = id;
+      el.textContent = id.charAt(0).toUpperCase() + id.slice(1);
+      el.style.borderLeft = `3px solid ${p.accent}`;
+      el.onclick = () => applyTheme(id);
+      chips.appendChild(el);
+    });
+
+    if (typeof chrome !== "undefined" && chrome.storage?.local) {
+      chrome.storage.local.get("activeTheme", ({ activeTheme }) => applyTheme(activeTheme || "linear"));
+    } else {
+      applyTheme("linear");
+    }
+
+    function go(e) {
+      e.preventDefault();
+      const v = document.getElementById("q").value.trim();
+      if (!v) return;
+      location.href = /^https?:\/\//i.test(v) ? v
+        : (v.includes(".") && !v.includes(" ")) ? "https://" + v
+        : "https://www.google.com/search?q=" + encodeURIComponent(v);
+    }
+  </script>
+</body>
+</html>

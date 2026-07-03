@@ -2,6 +2,8 @@
   "name": "spartdata-web",
   "version": "1.0.0",
   "private": true,
+  "author": "austin33133@gmail.com",
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,8 +11,10 @@
     "lint": "next lint",
     "export:spark-gif": "tsx scripts/export-spark-gif.ts",
     "verify:ja-locale": "node scripts/verify-ja-locale.mjs",
+    "verify:design-tokens": "node scripts/verify-design-tokens.mjs",
     "compare:i18n-keys": "node scripts/compare-i18n-keys.mjs",
-    "expire:pt-lots": "node scripts/expire-pt-lots.mjs"
+    "expire:pt-lots": "node scripts/expire-pt-lots.mjs",
+    "skills:export": "node scripts/export-agent-skills.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",

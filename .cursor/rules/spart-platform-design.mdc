@@ -1,0 +1,14 @@
+---
+description: Platform UI DNA — white, ink, Hermès orange only
+globs: components/platform/**/*,components/gallery/**/*,app/viphome/**/*,app/globals.css
+alwaysApply: false
+---
+
+# Spart Platform Design DNA
+
+- **Colors**: `#FFFFFF`, `#0B1220` (ink), `#F37021` (hermes). CTAs use `bg-hermes`, not `brand-600`.
+- **Hierarchy**: One hero per page; one primary CTA (48px, rounded-full); secondary actions are text links.
+- **Homepage order**: ShowcaseHero → TrustStrip → SocialProofStrip → HeroQuickLinks → tabs/grid.
+- **Whitespace**: section-y (72–96px); demote QuickModelRow when logged in.
+- **Regional hero**: `getFeaturedShowcase(locale)` + `t.showcase.headline/subhead`.
+- **Trust**: never claim official Rakuten/Amazon partnership — use "Works for" / "适用渠道".

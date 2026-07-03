@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Prism Browser</title>
+<style>
+  :root { --bg:#0F0F12; --surface:#18181B; --accent:#6366F1; --text:#FAFAFA; --muted:#A1A1AA; --border:#3F3F46; }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:48px 24px}
+  .state{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#22C55E;margin-bottom:12px}
+  .state::before{content:"";width:8px;height:8px;border-radius:50%;background:#22C55E;box-shadow:0 0 12px #22C55E}
+  h1{font-size:32px;font-weight:700;margin-bottom:4px}
+  .tag{color:var(--muted);font-size:14px;margin-bottom:32px}
+  .tag em{color:var(--accent);font-style:normal}
+  .search{width:min(640px,100%);display:flex;gap:8px;margin-bottom:36px}
+  .search input{flex:1;background:var(--surface);border:1px solid var(--border);color:var(--text);border-radius:10px;padding:14px 18px;font-size:15px;outline:none}
+  .search input:focus{border-color:var(--accent)}
+  .search button{background:var(--accent);color:#fff;border:none;border-radius:10px;padding:0 22px;font-weight:600;cursor:pointer}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;width:min(760px,100%)}
+  a.card{display:block;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 16px;text-decoration:none;color:var(--text);font-size:14px}
+  a.card:hover{border-color:var(--accent)}
+  a.card span{display:block;font-size:11px;color:var(--muted);margin-top:4px;font-family:monospace}
+  .foot{margin-top:40px;font-size:11px;color:var(--muted);text-align:center;line-height:1.8}
+</style>
+</head>
+<body>
+  <div class="state">Prism Browser</div>
+  <h1>Dev State</h1>
+  <p class="tag">Phase 1 standalone browser · <em>Chromium engine</em></p>
+  <form class="search" onsubmit="go(event)">
+    <input id="q" placeholder="Search or enter URL..." autofocus />
+    <button type="submit">Go</button>
+  </form>
+  <div class="grid">
+    <a class="card" href="http://localhost:3000">Spart Local<span>localhost:3000</span></a>
+    <a class="card" href="https://github.com">GitHub</a>
+    <a class="card" href="https://developer.mozilla.org">MDN</a>
+    <a class="card" href="https://www.spartdata.com">Spart Data</a>
+    <a class="card" href="http://localhost:3000/generate">WebUI<span>/generate</span></a>
+    <a class="card" href="http://localhost:3000/console">Console</a>
+  </div>
+  <p class="foot">After testing succeeds, this becomes Skill + browser plugin for any Chromium.</p>
+  <script>
+    function go(e){e.preventDefault();const v=document.getElementById("q").value.trim();if(!v)return;
+    location.href=/^https?:\/\//i.test(v)?v:(v.includes(".")&&!v.includes(" ")?"https://"+v:"https://www.google.com/search?q="+encodeURIComponent(v));}
+  </script>
+</body>
+</html>

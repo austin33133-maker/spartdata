@@ -2,14 +2,14 @@ import { getShowcaseEntries, showcaseImagePath } from "@/lib/showcase";
 
 /** Server-rendered homepage shell — real showcase thumbs paint before client JS. */
 export function StudioHomeSsrShell() {
-  const railItems = ["home", "create", "agent", "api"];
+  const railItems = ["home", "create", "agent", "assets", "api"];
   const preview = getShowcaseEntries().slice(0, 24);
 
   return (
     <div id="studio-ssr-shell" className="studio-app studio-ssr-shell" aria-hidden="true">
       <aside className="studio-rail hidden lg:flex">
         <div className="studio-rail-logo">
-          <div className="studio-ssr-bone h-9 w-9 rounded-[22%]" />
+          <div className="studio-ssr-bone h-9 w-9 rounded-md" />
         </div>
         <nav className="studio-rail-nav">
           {railItems.map((label) => (
@@ -49,7 +49,7 @@ export function StudioHomeSsrShell() {
                 <div className="studio-ssr-bone mx-auto h-4 w-64 rounded" />
               </div>
 
-              <div className="studio-ssr-bone mx-auto mb-8 h-[132px] w-full max-w-[920px] rounded-[20px]" />
+              <div className="studio-ssr-bone mx-auto mb-8 h-[132px] w-full max-w-[920px] rounded-lg" />
 
               <div className="studio-ssr-masonry">
                 {preview.map((entry) => {
@@ -60,7 +60,7 @@ export function StudioHomeSsrShell() {
                   return (
                     <div
                       key={entry.id}
-                      className="studio-ssr-masonry-item overflow-hidden rounded-xl bg-white ring-1 ring-[#ebebeb]"
+                      className="studio-ssr-masonry-item overflow-hidden rounded-md bg-white ring-1 ring-[var(--border)]"
                       style={{ aspectRatio: ratio > 0 ? ratio : 1 }}
                     >
                       {/* eslint-disable-next-line @next/next/no-img-element */}

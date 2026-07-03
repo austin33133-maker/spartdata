@@ -1,0 +1,8 @@
+﻿node_modules/
+.next/
+dist/
+.data/
+*.log
+deploy/
+prism-client/win/bundle/
+prism-client/bundle/

@@ -1,0 +1,20 @@
+node_modules
+.next
+.env.local
+.env*.local
+.env.production
+.upstream-keys.env
+dist
+*.log
+.data
+
+# Local / deploy artifacts
+*.tgz
+*.tar.gz
+tmp_*
+query
+tsconfig.tsbuildinfo
+
+# Regenerated Prism Browser offline pack (sync-bundle.ps1)
+prism-client/win/bundle/
+prism-client/bundle/

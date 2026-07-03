@@ -1,0 +1,28 @@
+#spart-dash-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  padding: 0.5rem 1rem;
+  font-size: 13px;
+  background: #fff7ed;
+  border-bottom: 1px solid #fed7aa;
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+}
+#spart-dash-top a {
+  color: #c2410c;
+  font-weight: 600;
+  text-decoration: none;
+}
+#spart-dash-top a:hover {
+  text-decoration: underline;
+}
+.spart-dash-top__hint {
+  color: #9a3412;
+  font-weight: 500;
+}
+.spart-dash-top__chat {
+  margin-left: auto;
+}

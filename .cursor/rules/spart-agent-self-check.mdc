@@ -1,0 +1,28 @@
+---
+description: Agent self-check before/after UI, deploy, or Spart Data releases
+alwaysApply: true
+---
+
+# Spart Agent Self-Check
+
+After UI, i18n, pricing, deploy, or QA work, run this checklist and report **PASS / FAIL / N/A** with evidence.
+
+## Engineering (hardcore)
+
+1. `npm run build` passes.
+2. No secrets in diff.
+3. **Whole app** accent purge: no `brand-600`, `brand-700`, `brand-50`, `purple-600`, `violet`, `fuchsia` in `app/`, `components/`, `lib/` (tailwind config tokens OK if unused).
+4. i18n: user-visible strings in `types.ts` + `en.ts`; `ja`/`zh-CN` localized; partial locales use `...en.*`.
+5. Deploy: tar → scp → `phase3-sync-mysql-env.sh` → build → `pm2 restart spartdata-web --update-env`.
+6. `/api/health`: `ok:true`, `newapi_db_backend: mysql` when MySQL creds exist.
+
+## Design & conversion
+
+7. 3-second test on logged-out homepage.
+8. Headline with numbers; TrustStrip + SocialProofStrip.
+9. Mobile: primary CTA visible early in DOM.
+10. Logged-in: hide campaign + promo; compact dock on browse.
+11. `/viphome`: comparison + free trial + i18n billing actions.
+12. `data/social-proof.json` for testimonials (no fake partner logos).
+
+Run `bash deploy/spart-qa.sh` before declaring done.

@@ -28,7 +28,7 @@ export function StudioHomeWelcome() {
           <SpartPotato size="xl" alive />
         </button>
         <span className="studio-dd-greeting-text">
-          {t.home.greetingSuffix ?? "プレミアムビジュアルを、ワンクリックで"}
+          {t.agent.greetingSuffix ?? t.home.greetingSuffix}
         </span>
       </h1>
     </div>

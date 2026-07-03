@@ -1,0 +1,23 @@
+{
+  "name": "Arena",
+  "version": 1,
+  "mode": "light",
+  "tokens": {
+    "accent": "#4A90D9",
+    "accentHover": "#6BA3E0",
+    "background": "#FAFAFA",
+    "surface": "#FFFFFF",
+    "surfaceElevated": "#FFFFFF",
+    "border": "#E8E8E8",
+    "textPrimary": "#4A4A4A",
+    "textSecondary": "#8A8A8A",
+    "tabActive": "#FFFFFF",
+    "tabInactive": "#FAFAFA",
+    "tabHover": "#F0F0F0",
+    "toolbar": "#FAFAFA",
+    "link": "#4A90D9",
+    "selection": "#4A90D922"
+  },
+  "chrome": { "frameColor": "#FAFAFA", "showAccentInTabStrip": true },
+  "meta": { "author": "Prism Design", "tags": ["designer", "light", "gallery"] }
+}

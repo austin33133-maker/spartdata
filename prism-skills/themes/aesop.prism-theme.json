@@ -1,0 +1,23 @@
+{
+  "name": "Aesop",
+  "version": 1,
+  "mode": "dark",
+  "tokens": {
+    "accent": "#C9A962",
+    "accentHover": "#D4BA7A",
+    "background": "#1A1A18",
+    "surface": "#252522",
+    "surfaceElevated": "#2E2E2A",
+    "border": "#3D3D38",
+    "textPrimary": "#E8E6E1",
+    "textSecondary": "#9C9890",
+    "tabActive": "#2E2E2A",
+    "tabInactive": "#1A1A18",
+    "tabHover": "#2A2A26",
+    "toolbar": "#1A1A18",
+    "link": "#D4BA7A",
+    "selection": "#C9A96233"
+  },
+  "chrome": { "frameColor": "#1A1A18", "showAccentInTabStrip": true },
+  "meta": { "author": "Prism Design", "tags": ["designer", "dark", "luxury"] }
+}

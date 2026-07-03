@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'" />
+  <title>Prism Dev State</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="dot"></div>
+    <div>
+      <h1>Prism Dev State</h1>
+      <p>Windows 客户端 · v1.1.0</p>
+    </div>
+  </header>
+
+  <section class="hero">
+    <p class="tagline">用上它，就是开发者状态</p>
+    <p class="sub">Chromium 引擎 · 桌面 Plugin · AI Skill · 不劫持品牌浏览器</p>
+  </section>
+
+  <section class="status" id="statusPanel">
+    <div class="row"><span>Claw Chrom / Chrome</span><span id="stClaw" class="pill">检测中</span></div>
+    <div class="row"><span>Plugin 已安装</span><span id="stPlugin" class="pill">检测中</span></div>
+    <div class="row"><span>Skill 已安装</span><span id="stSkill" class="pill">检测中</span></div>
+  </section>
+
+  <section class="actions">
+    <button class="primary" id="btnInstallAll">一键安装 Plugin + Skill</button>
+    <button id="btnInstallPlugin">仅安装 Plugin</button>
+    <button id="btnInstallSkill">仅安装 Skill (Cursor)</button>
+    <button id="btnExtensions">打开浏览器扩展页</button>
+    <button class="ghost" id="btnFolder">打开 Plugin 文件夹</button>
+  </section>
+
+  <section class="steps">
+    <h2>安装后 3 步</h2>
+    <ol>
+      <li>点击「打开浏览器扩展页」</li>
+      <li>开启<strong>开发者模式</strong> → 加载已解压的扩展</li>
+      <li>选择 <code id="pluginPath">%LOCALAPPDATA%\PrismBrowser\plugin</code></li>
+    </ol>
+  </section>
+
+  <footer>
+    <p>禁用扩展即可退出 Dev State，Claw Chrom 品牌功能不受影响。</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

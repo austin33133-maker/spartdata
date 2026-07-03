@@ -1,0 +1,23 @@
+{
+  "name": "Apple",
+  "version": 1,
+  "mode": "dark",
+  "tokens": {
+    "accent": "#0A84FF",
+    "accentHover": "#409CFF",
+    "background": "#1C1C1E",
+    "surface": "#2C2C2E",
+    "surfaceElevated": "#3A3A3C",
+    "border": "#48484A",
+    "textPrimary": "#F5F5F7",
+    "textSecondary": "#98989D",
+    "tabActive": "#3A3A3C",
+    "tabInactive": "#1C1C1E",
+    "tabHover": "#323234",
+    "toolbar": "#1C1C1E",
+    "link": "#409CFF",
+    "selection": "#0A84FF33"
+  },
+  "chrome": { "frameColor": "#1C1C1E", "showAccentInTabStrip": true },
+  "meta": { "author": "Prism Design", "tags": ["designer", "dark", "system"] }
+}

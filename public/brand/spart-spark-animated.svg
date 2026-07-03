@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Spart 小光 Spark animated">
+  <title>Spart 小光 Spark</title>
+  <defs>
+    <radialGradient id="sparkBody" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFE8CC"/>
+      <stop offset="45%" stop-color="#FF9F43"/>
+      <stop offset="100%" stop-color="#E85D04"/>
+    </radialGradient>
+    <linearGradient id="sparkRing" x1="8" y1="52" x2="92" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#FF8533" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0.15"/>
+    </linearGradient>
+    <filter id="sparkSoftGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <radialGradient id="auraGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF8533" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FF8533" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- 光晕脉冲 -->
+  <circle cx="50" cy="50" r="34" fill="url(#auraGrad)">
+    <animate attributeName="opacity" values="0.35;0.62;0.35" dur="3.6s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="scale" values="0.92;1.06;0.92" dur="3.6s" repeatCount="indefinite" additive="sum"/>
+  </circle>
+
+  <!-- 整体悬浮 -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="0,0; 0,-8; 0,0" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" keyTimes="0;0.5;1"/>
+
+    <!-- 数据轨道倾斜 -->
+    <ellipse cx="50" cy="54" rx="37" ry="13" fill="none" stroke="url(#sparkRing)" stroke-width="2" stroke-dasharray="5 4" opacity="0.88">
+      <animateTransform attributeName="transform" type="rotate" values="-10 50 54; 10 50 54; -10 50 54" dur="4.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" keyTimes="0;0.5;1"/>
+    </ellipse>
+
+    <g fill="#FF8533">
+      <circle cx="14" cy="54" r="2.2" opacity="0.55"/>
+      <circle cx="86" cy="54" r="2.2" opacity="0.55"/>
+      <circle cx="50" cy="41" r="1.8" opacity="0.45"/>
+    </g>
+
+    <g filter="url(#sparkSoftGlow)">
+      <circle cx="50" cy="50" r="23" fill="url(#sparkBody)"/>
+      <ellipse cx="42" cy="40" rx="9" ry="6" fill="#FFFFFF" opacity="0.42"/>
+      <ellipse cx="50" cy="52" rx="13" ry="11" fill="#FFF9F2" opacity="0.92"/>
+
+      <!-- 眨眼 -->
+      <g transform="translate(50 51)" fill="#3D2810">
+        <g>
+          <animateTransform attributeName="transform" type="scale" values="1 1; 1 0.1; 1 1; 1 1; 1 1" dur="5.2s" repeatCount="indefinite" keyTimes="0;0.03;0.06;0.94;1"/>
+          <g transform="translate(-50 -51)">
+            <circle cx="44" cy="51" r="2.8"/>
+            <circle cx="56" cy="51" r="2.8"/>
+            <circle cx="45" cy="50" r="1" fill="#FFFFFF" opacity="0.95"/>
+            <circle cx="57" cy="50" r="1" fill="#FFFFFF" opacity="0.95"/>
+          </g>
+        </g>
+      </g>
+
+      <path d="M44 57 Q50 61 56 57" fill="none" stroke="#3D2810" stroke-width="1.8" stroke-linecap="round"/>
+
+      <!-- 星芒闪烁 -->
+      <g transform="translate(50 29)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="0;12;0" dur="2.8s" repeatCount="indefinite"/>
+          <g>
+            <animateTransform attributeName="transform" type="scale" values="1;1.15;1" dur="2.8s" repeatCount="indefinite"/>
+            <g transform="translate(-50 -29)">
+              <path d="M50 24 L51.2 27.8 L55 28.5 L52.2 31.2 L53 35 L50 33 L47 35 L47.8 31.2 L45 28.5 L48.8 27.8 Z" fill="#FFE066" stroke="#FF8533" stroke-width="0.8" stroke-linejoin="round">
+                <animate attributeName="opacity" values="1;0.78;1" dur="2.8s" repeatCount="indefinite"/>
+              </path>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

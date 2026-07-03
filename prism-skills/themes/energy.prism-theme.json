@@ -1,0 +1,27 @@
+{
+  "name": "Energy",
+  "version": 1,
+  "mode": "dark",
+  "tokens": {
+    "accent": "#FF2D95",
+    "accentHover": "#FF5CB0",
+    "background": "#1A0A2E",
+    "surface": "#2D1B4E",
+    "surfaceElevated": "#3D2660",
+    "border": "#5A3D8A",
+    "textPrimary": "#FFFFFF",
+    "textSecondary": "#C4B5FD",
+    "tabActive": "#3D2660",
+    "tabInactive": "#1A0A2E",
+    "tabHover": "#352060",
+    "toolbar": "#1A0A2E",
+    "link": "#00D4FF",
+    "selection": "#FF2D9533"
+  },
+  "chrome": { "frameColor": "#1A0A2E", "showAccentInTabStrip": true },
+  "meta": {
+    "author": "Prism Design",
+    "tags": ["ai-user", "energy", "playful", "pixel"],
+    "tagline": "Play Your Energy"
+  }
+}

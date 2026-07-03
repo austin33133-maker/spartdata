@@ -1,0 +1,2980 @@
+﻿{
+  "version": 2,
+  "items": [
+    {
+      "id": "w-tea",
+      "title": "高端茶饮静物",
+      "author": "Spart Studio",
+      "authorId": "yuki",
+      "likes": 8420,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "写真",
+      "categoryKey": "photo",
+      "tags": [
+        "静物",
+        "和風"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&h=900&fit=crop",
+      "params": {
+        "prompt": "japanese tea ceremony, ceramic cup, steam, soft window light, editorial photo",
+        "negative": "blur, watermark",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 120384,
+        "width": 768,
+        "height": 1152
+      }
+    },
+    {
+      "id": "w-apple",
+      "title": "米其林美食俯拍",
+      "author": "Spart Studio",
+      "authorId": "neon",
+      "likes": 12600,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "グラフィック",
+      "categoryKey": "graphic",
+      "tags": [
+        "SNS",
+        "ネオン"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?w=600&h=750&fit=crop",
+      "params": {
+        "prompt": "glowing green apple in hand, dark background, cinematic rim light",
+        "negative": "low quality, text",
+        "sampler": "Euler a",
+        "steps": 30,
+        "cfg": 8,
+        "seed": 928374,
+        "width": 768,
+        "height": 960
+      }
+    },
+    {
+      "id": "w-fox",
+      "title": "潮玩 IP 主视觉",
+      "author": "Spart Lab",
+      "authorId": "user-anime",
+      "likes": 18900,
+      "modelId": "anime-v6",
+      "modelName": "Anime V6",
+      "category": "アニメ・ゲーム",
+      "categoryKey": "anime",
+      "tags": [
+        "キャラ",
+        "春"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=600&h=850&fit=crop",
+      "params": {
+        "prompt": "anime girl fox ears, red dress, cherry blossom, fantasy portrait",
+        "negative": "bad anatomy, extra fingers",
+        "sampler": "Euler a",
+        "steps": 32,
+        "cfg": 8,
+        "seed": 445566,
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "id": "w-fashion1",
+      "title": "Vogue 级街拍",
+      "author": "Lens Collective",
+      "authorId": "tokyo-lens",
+      "likes": 6730,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "ファッション",
+      "categoryKey": "fashion",
+      "tags": [
+        "ルックブック",
+        "街撮り"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&h=900&fit=crop",
+      "params": {
+        "prompt": "street fashion editorial, model walking, urban tokyo, natural light",
+        "negative": "overexposed, plastic skin",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 32,
+        "cfg": 7,
+        "seed": 778899,
+        "width": 768,
+        "height": 1152
+      }
+    },
+    {
+      "id": "w-fashion2",
+      "title": "奢侈品 Lookbook",
+      "author": "Atelier Form",
+      "authorId": "brand-lab",
+      "likes": 4520,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "ファッション",
+      "categoryKey": "fashion",
+      "tags": [
+        "EC",
+        "白背景"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1483985988355-763728e3685b?w=600&h=800&fit=crop",
+      "params": {
+        "prompt": "fashion lookbook, clean white background, soft studio lighting, catalog style, japanese e-commerce",
+        "negative": "clutter, shadow",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 6.5,
+        "seed": 334455,
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "id": "w-product1",
+      "title": "智能手表 Hero",
+      "author": "Product Craft",
+      "authorId": "user-ec",
+      "likes": 3890,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "EC 商品",
+      "categoryKey": "ec",
+      "tags": [
+        "白背景",
+        "商品"
+      ],
+      "featured": true,
+      "costPt": 12,
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=600&fit=crop",
+      "params": {
+        "prompt": "product photography smartwatch on pure white background, studio lighting, amazon main image style, japanese e-commerce",
+        "negative": "shadow, clutter, watermark",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 25,
+        "cfg": 6.5,
+        "seed": 112233,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "id": "w-product2",
+      "title": "耳机奢侈品主图",
+      "author": "Product Craft",
+      "authorId": "user-ec",
+      "likes": 2910,
+      "modelId": "wf-ec-retouch",
+      "modelName": "EC 精修ワークフロー",
+      "category": "EC 商品",
+      "categoryKey": "ec",
+      "tags": [
+        "精修",
+        "3C"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=700&fit=crop",
+      "params": {
+        "prompt": "headphones product shot, gradient background, premium lighting, e-commerce hero",
+        "negative": "noise, blur",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 26,
+        "cfg": 7,
+        "seed": 556677,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "id": "w-arch",
+      "title": "现代建筑大片",
+      "author": "Arch Vision",
+      "authorId": "arch-viz",
+      "likes": 5240,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "建築",
+      "categoryKey": "architecture",
+      "tags": [
+        "外観",
+        "ビジネス"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=900&fit=crop",
+      "params": {
+        "prompt": "modern glass skyscraper, blue hour, architectural visualization",
+        "negative": "distortion, blur",
+        "sampler": "DPM++ SDE Karras",
+        "steps": 35,
+        "cfg": 7.5,
+        "seed": 998877,
+        "width": 768,
+        "height": 1152
+      }
+    },
+    {
+      "id": "w-interior",
+      "title": "AD 封面级客厅",
+      "author": "Space Edit",
+      "authorId": "interior",
+      "likes": 4180,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "建築",
+      "categoryKey": "architecture",
+      "tags": [
+        "インテリア",
+        "北欧"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&h=800&fit=crop",
+      "params": {
+        "prompt": "scandinavian living room, natural wood, soft daylight, interior design",
+        "negative": "clutter, dark",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 30,
+        "cfg": 7,
+        "seed": 667788,
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "id": "w-portrait",
+      "title": "杂志封面人像",
+      "author": "Portrait Co",
+      "authorId": "user-photo",
+      "likes": 9120,
+      "modelId": "star-3",
+      "modelName": "Flux.2 Pro",
+      "category": "写真",
+      "categoryKey": "photo",
+      "tags": [
+        "ポートレート",
+        "自然光"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&h=850&fit=crop",
+      "params": {
+        "prompt": "natural light portrait, soft bokeh, editorial beauty photography",
+        "negative": "harsh shadow, over retouched",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 32,
+        "cfg": 7,
+        "seed": 223344,
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "id": "w-illust",
+      "title": "赛博电影概念",
+      "author": "Future Frame",
+      "authorId": "future",
+      "likes": 15600,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "イラスト",
+      "categoryKey": "illustration",
+      "tags": [
+        "SF",
+        "ネオン"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&h=950&fit=crop",
+      "params": {
+        "prompt": "cyberpunk city at night, neon rain, cinematic wide shot",
+        "negative": "blurry, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 3849201,
+        "width": 768,
+        "height": 1280
+      }
+    },
+    {
+      "id": "w-game",
+      "title": "AAA 游戏 Key Art",
+      "author": "Game Forge",
+      "authorId": "game-art",
+      "likes": 7840,
+      "modelId": "ill-anime-xl",
+      "modelName": "ill アニメ XL",
+      "category": "アニメ・ゲーム",
+      "categoryKey": "anime",
+      "tags": [
+        "RPG",
+        "キャラ"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1511512578047-dfb367046420?w=600&h=800&fit=crop",
+      "params": {
+        "prompt": "fantasy warrior spear, epic landscape, game key visual style",
+        "negative": "bad hands, blur",
+        "sampler": "Euler a",
+        "steps": 30,
+        "cfg": 8,
+        "seed": 112211,
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "id": "w-food",
+      "title": "高端餐饮主视觉",
+      "author": "Spart Studio",
+      "authorId": "food-ads",
+      "likes": 3210,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "EC 商品",
+      "categoryKey": "ec",
+      "tags": [
+        "フード",
+        "広告"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&h=650&fit=crop",
+      "params": {
+        "prompt": "delicious pizza top view, food advertising, vibrant colors, japanese delivery app banner",
+        "negative": "blur, dull",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 26,
+        "cfg": 6.5,
+        "seed": 887766,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "id": "w-poster",
+      "title": "4A 品牌 Launch KV",
+      "author": "Brand Atelier",
+      "authorId": "design-lab",
+      "likes": 5670,
+      "modelId": "qwen-edit",
+      "modelName": "Qwen-Edit",
+      "category": "グラフィック",
+      "categoryKey": "graphic",
+      "tags": [
+        "ポスター",
+        "タイポ"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&h=900&fit=crop",
+      "params": {
+        "prompt": "bold graphic poster, geometric shapes, modern typography layout",
+        "negative": "messy, unreadable text",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 554433,
+        "width": 768,
+        "height": 1152
+      }
+    },
+    {
+      "id": "w-video-frame",
+      "title": "奢侈品影片静帧",
+      "author": "Spart Official",
+      "authorId": "official",
+      "likes": 6100,
+      "modelId": "seedance-2",
+      "modelName": "Seedance 2.0",
+      "category": "EC 商品",
+      "categoryKey": "ec",
+      "tags": [
+        "動画",
+        "9:16"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=600&h=800&fit=crop",
+      "params": {
+        "prompt": "product showcase video frame, smooth motion blur, 9:16 vertical, japanese e-commerce ad",
+        "negative": "shaky, blur",
+        "sampler": "Video",
+        "steps": 1,
+        "cfg": 1,
+        "seed": 9988776,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    {
+      "id": "w-cosmetics",
+      "title": "高端美妆 Campaign",
+      "author": "Beauty Luxe",
+      "authorId": "beauty",
+      "likes": 4890,
+      "modelId": "wf-ec-bg",
+      "modelName": "EC 背景換え Pro",
+      "category": "EC 商品",
+      "categoryKey": "ec",
+      "tags": [
+        "コスメ",
+        "白背景"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&h=750&fit=crop",
+      "params": {
+        "prompt": "cosmetics product flat lay, marble background, luxury beauty ad, rakuten main image style",
+        "negative": "shadow, clutter",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 25,
+        "cfg": 6.5,
+        "seed": 776655,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "id": "w-sneaker",
+      "title": "限量球鞋 Hero",
+      "author": "Sneaker Luxe",
+      "authorId": "sneaker",
+      "likes": 7320,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "EC 商品",
+      "categoryKey": "ec",
+      "tags": [
+        "シューズ",
+        "EC"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=700&fit=crop",
+      "params": {
+        "prompt": "red sneaker floating, dynamic splash, product hero shot, white background e-commerce",
+        "negative": "blur, watermark",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 443322,
+        "width": 1024,
+        "height": 1024
+      }
+    },
+    {
+      "id": "w-kimono",
+      "title": "高定国风时装",
+      "author": "East Atelier",
+      "authorId": "wafu",
+      "likes": 8940,
+      "modelId": "star-3",
+      "modelName": "Flux.2 Pro",
+      "category": "ファッション",
+      "categoryKey": "fashion",
+      "tags": [
+        "和服",
+        "伝統"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1528164344705-47542687000d?w=600&h=900&fit=crop",
+      "params": {
+        "prompt": "modern kimono fashion portrait, temple background, golden hour",
+        "negative": "bad anatomy, blur",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 32,
+        "cfg": 7,
+        "seed": 221133,
+        "width": 768,
+        "height": 1152
+      }
+    },
+    {
+      "id": "w-abstract",
+      "title": "画廊级流体艺术",
+      "author": "Art Lab",
+      "authorId": "user-art",
+      "likes": 4120,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "イラスト",
+      "categoryKey": "illustration",
+      "tags": [
+        "抽象",
+        "4K"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=600&h=700&fit=crop",
+      "params": {
+        "prompt": "abstract fluid art, vibrant gradient, 4k wallpaper",
+        "negative": "text, watermark",
+        "sampler": "DPM++ SDE Karras",
+        "steps": 35,
+        "cfg": 7.5,
+        "seed": 5566778,
+        "width": 768,
+        "height": 768
+      }
+    },
+    {
+      "id": "w-cafe",
+      "title": "精品咖啡 Editorial",
+      "author": "Lifestyle Co",
+      "authorId": "lifestyle",
+      "likes": 3560,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "写真",
+      "categoryKey": "photo",
+      "tags": [
+        "ライフスタイル",
+        "カフェ"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&h=800&fit=crop",
+      "params": {
+        "prompt": "cozy cafe latte art, warm tones, lifestyle photography tokyo",
+        "negative": "dark, blur",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 990011,
+        "width": 768,
+        "height": 1024
+      }
+    },
+    {
+      "id": "w-pet",
+      "title": "宠物奢侈品大片",
+      "author": "Pet Luxe",
+      "authorId": "pet",
+      "likes": 11200,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "写真",
+      "categoryKey": "photo",
+      "tags": [
+        "ペット",
+        "SNS"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&h=750&fit=crop",
+      "params": {
+        "prompt": "cute cat portrait, shallow depth of field, instagram style",
+        "negative": "blur, extra limbs",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 881122,
+        "width": 768,
+        "height": 960
+      }
+    },
+    {
+      "id": "w-sakura",
+      "title": "春季奢侈 Campaign",
+      "author": "Spart Official",
+      "authorId": "official",
+      "likes": 9800,
+      "modelId": "effect-sakura",
+      "modelName": "桜季節エフェクト",
+      "category": "グラフィック",
+      "categoryKey": "graphic",
+      "tags": [
+        "季節",
+        "春"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1522383225653-ed111181a951?w=600&h=850&fit=crop",
+      "params": {
+        "prompt": "cherry blossom season marketing visual, pink petals, soft light, japanese campaign",
+        "negative": "dark, winter",
+        "sampler": "Video",
+        "steps": 1,
+        "cfg": 1,
+        "seed": 123456,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    {
+      "id": "w-ui",
+      "title": "顶级 SaaS UI Mock",
+      "author": "Product Design",
+      "authorId": "product",
+      "likes": 2890,
+      "modelId": "qwen-image",
+      "modelName": "Qwen-Image",
+      "category": "グラフィック",
+      "categoryKey": "graphic",
+      "tags": [
+        "UI",
+        "SaaS"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1558655146-364adaf1fcc9?w=600&h=700&fit=crop",
+      "params": {
+        "prompt": "mobile app ui mockup on desk, clean minimal, product design",
+        "negative": "clutter, blur",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 26,
+        "cfg": 7,
+        "seed": 667799,
+        "width": 1024,
+        "height": 768
+      }
+    },
+    {
+      "id": "w-warrior",
+      "title": "史诗奇幻海报",
+      "author": "Concept Forge",
+      "authorId": "concept",
+      "likes": 13400,
+      "modelId": "aw-painting",
+      "modelName": "AWPainting",
+      "category": "イラスト",
+      "categoryKey": "illustration",
+      "tags": [
+        "コンセプト",
+        "ファンタジー"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1579546929518-9e396f3cc809?w=600&h=950&fit=crop",
+      "params": {
+        "prompt": "epic fantasy character, ethereal light, concept art painting",
+        "negative": "blur, low detail",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 34,
+        "cfg": 7.5,
+        "seed": 4455667,
+        "width": 768,
+        "height": 1280
+      }
+    },
+    {
+      "id": "w-lib-001",
+      "title": "商业主视觉 · 0009fc4c023443409d3b4042",
+      "author": "Lens Collective",
+      "authorId": "tokyo-lens",
+      "likes": 1337,
+      "modelId": "qwen-image",
+      "modelName": "Qwen-Image",
+      "category": "品牌平面",
+      "categoryKey": "graphic",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "品牌平面"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 品牌平面, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100001,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-002",
+      "title": "品牌 Campaign · 02c77847e7e24f90807c65aa",
+      "author": "Brand Atelier",
+      "authorId": "design-lab",
+      "likes": 1474,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "时尚大片",
+      "categoryKey": "fashion",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "时尚大片"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 时尚大片, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100002,
+        "width": 500,
+        "height": 745
+      }
+    },
+    {
+      "id": "w-lib-003",
+      "title": "创意大片 · 0bcbd760789c422882ecdc6d",
+      "author": "Product Craft",
+      "authorId": "user-ec",
+      "likes": 1611,
+      "modelId": "wf-ec-retouch",
+      "modelName": "EC 精修",
+      "category": "电商主图",
+      "categoryKey": "ec",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "电商主图"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 电商主图, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100003,
+        "width": 500,
+        "height": 673
+      }
+    },
+    {
+      "id": "w-lib-004",
+      "title": "灵感精选 · 0cb27b9c59a943e59189621d",
+      "author": "Future Frame",
+      "authorId": "future",
+      "likes": 1748,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "空间建筑",
+      "categoryKey": "architecture",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "空间建筑"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 空间建筑, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100004,
+        "width": 500,
+        "height": 668
+      }
+    },
+    {
+      "id": "w-lib-005",
+      "title": "4A 级 KV · 0e08fb61347a4104b3bf8a69",
+      "author": "Art Lab",
+      "authorId": "user-art",
+      "likes": 1885,
+      "modelId": "anime-v6",
+      "modelName": "Anime V6",
+      "category": "IP 角色",
+      "categoryKey": "anime",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "IP 角色"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, IP 角色, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100005,
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "id": "w-lib-006",
+      "title": "电商 Hero · 13e4e45671574957b48d7f2f",
+      "author": "Portrait Co",
+      "authorId": "user-photo",
+      "likes": 2022,
+      "modelId": "aw-painting",
+      "modelName": "AWPainting",
+      "category": "概念插画",
+      "categoryKey": "illustration",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "概念插画"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 概念插画, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100006,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-007",
+      "title": "时尚 Editorial · 188dc9cdfc1847b2a144bc90",
+      "author": "Game Forge",
+      "authorId": "game-art",
+      "likes": 2159,
+      "modelId": "seedance-2",
+      "modelName": "Seedance 2.0",
+      "category": "视频静帧",
+      "categoryKey": "video",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "视频静帧"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 视频静帧, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100007,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-008",
+      "title": "Spart Luxe · 1965d012b2df4b20ab182776",
+      "author": "Beauty Luxe",
+      "authorId": "beauty",
+      "likes": 2296,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "商业摄影",
+      "categoryKey": "photo",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "商业摄影"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 商业摄影, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100008,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-009",
+      "title": "商业主视觉 · 1f85327dde8f4b029db788e5",
+      "author": "Lifestyle Co",
+      "authorId": "lifestyle",
+      "likes": 2433,
+      "modelId": "qwen-image",
+      "modelName": "Qwen-Image",
+      "category": "品牌平面",
+      "categoryKey": "graphic",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "品牌平面"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 品牌平面, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100009,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-010",
+      "title": "品牌 Campaign · 20e128aa88104477b7b5bb38",
+      "author": "Spart Official",
+      "authorId": "official",
+      "likes": 2570,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "时尚大片",
+      "categoryKey": "fashion",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "时尚大片"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 时尚大片, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100010,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-011",
+      "title": "创意大片 · 2432a232924d46419c00149d",
+      "author": "Lens Collective",
+      "authorId": "tokyo-lens",
+      "likes": 2707,
+      "modelId": "wf-ec-retouch",
+      "modelName": "EC 精修",
+      "category": "电商主图",
+      "categoryKey": "ec",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "电商主图"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 电商主图, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100011,
+        "width": 500,
+        "height": 668
+      }
+    },
+    {
+      "id": "w-lib-012",
+      "title": "灵感精选 · 24fb0394b4f74a5a85c5fc09",
+      "author": "Brand Atelier",
+      "authorId": "design-lab",
+      "likes": 2844,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "空间建筑",
+      "categoryKey": "architecture",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "空间建筑"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 空间建筑, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100012,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-013",
+      "title": "4A 级 KV · 2776d908014b4f398268d925",
+      "author": "Product Craft",
+      "authorId": "user-ec",
+      "likes": 2981,
+      "modelId": "anime-v6",
+      "modelName": "Anime V6",
+      "category": "IP 角色",
+      "categoryKey": "anime",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "IP 角色"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, IP 角色, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100013,
+        "width": 480,
+        "height": 854
+      }
+    },
+    {
+      "id": "w-lib-014",
+      "title": "电商 Hero · 2782cba0f0384ded9e577796",
+      "author": "Future Frame",
+      "authorId": "future",
+      "likes": 3118,
+      "modelId": "aw-painting",
+      "modelName": "AWPainting",
+      "category": "概念插画",
+      "categoryKey": "illustration",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "概念插画"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 概念插画, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100014,
+        "width": 480,
+        "height": 642
+      }
+    },
+    {
+      "id": "w-lib-015",
+      "title": "时尚 Editorial · 2841b0b5c40941f9ac4792c3",
+      "author": "Art Lab",
+      "authorId": "user-art",
+      "likes": 3255,
+      "modelId": "seedance-2",
+      "modelName": "Seedance 2.0",
+      "category": "视频静帧",
+      "categoryKey": "video",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "视频静帧"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 视频静帧, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100015,
+        "width": 500,
+        "height": 281
+      }
+    },
+    {
+      "id": "w-lib-016",
+      "title": "Spart Luxe · 2b73218e169a481f9e674884",
+      "author": "Portrait Co",
+      "authorId": "user-photo",
+      "likes": 3392,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "商业摄影",
+      "categoryKey": "photo",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "商业摄影"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 商业摄影, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100016,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-017",
+      "title": "商业主视觉 · 2c9ea22cd8f047e8b72587db",
+      "author": "Game Forge",
+      "authorId": "game-art",
+      "likes": 3529,
+      "modelId": "qwen-image",
+      "modelName": "Qwen-Image",
+      "category": "品牌平面",
+      "categoryKey": "graphic",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "品牌平面"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 品牌平面, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100017,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-018",
+      "title": "品牌 Campaign · 2d13a186fc964a32a354d89a",
+      "author": "Beauty Luxe",
+      "authorId": "beauty",
+      "likes": 3666,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "时尚大片",
+      "categoryKey": "fashion",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "时尚大片"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 时尚大片, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100018,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-019",
+      "title": "创意大片 · 2e73fd749d344c909f541401",
+      "author": "Lifestyle Co",
+      "authorId": "lifestyle",
+      "likes": 3803,
+      "modelId": "wf-ec-retouch",
+      "modelName": "EC 精修",
+      "category": "电商主图",
+      "categoryKey": "ec",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "电商主图"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 电商主图, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100019,
+        "width": 500,
+        "height": 668
+      }
+    },
+    {
+      "id": "w-lib-020",
+      "title": "灵感精选 · 3610291e0b3f463eab282854",
+      "author": "Spart Official",
+      "authorId": "official",
+      "likes": 3940,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "空间建筑",
+      "categoryKey": "architecture",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "空间建筑"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 空间建筑, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100020,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-021",
+      "title": "4A 级 KV · 390c1eddb80543d9af57581a",
+      "author": "Lens Collective",
+      "authorId": "tokyo-lens",
+      "likes": 4077,
+      "modelId": "anime-v6",
+      "modelName": "Anime V6",
+      "category": "IP 角色",
+      "categoryKey": "anime",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "IP 角色"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, IP 角色, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100021,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-022",
+      "title": "电商 Hero · 3b2acefa3c174932b6bd26ef",
+      "author": "Brand Atelier",
+      "authorId": "design-lab",
+      "likes": 4214,
+      "modelId": "aw-painting",
+      "modelName": "AWPainting",
+      "category": "概念插画",
+      "categoryKey": "illustration",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "概念插画"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 概念插画, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100022,
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "id": "w-lib-023",
+      "title": "时尚 Editorial · 4056d3fdf149497aa6dc706b",
+      "author": "Product Craft",
+      "authorId": "user-ec",
+      "likes": 4351,
+      "modelId": "seedance-2",
+      "modelName": "Seedance 2.0",
+      "category": "视频静帧",
+      "categoryKey": "video",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "视频静帧"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 视频静帧, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100023,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-024",
+      "title": "Spart Luxe · 48d33a40a96e4ec3afa6b4b2",
+      "author": "Future Frame",
+      "authorId": "future",
+      "likes": 4488,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "商业摄影",
+      "categoryKey": "photo",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "商业摄影"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 商业摄影, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100024,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-025",
+      "title": "商业主视觉 · 505e8c68c8444cfe8cabee74",
+      "author": "Art Lab",
+      "authorId": "user-art",
+      "likes": 4625,
+      "modelId": "qwen-image",
+      "modelName": "Qwen-Image",
+      "category": "品牌平面",
+      "categoryKey": "graphic",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "品牌平面"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 品牌平面, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100025,
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "id": "w-lib-026",
+      "title": "品牌 Campaign · 54a52d4867a34bfc9bbc9944",
+      "author": "Portrait Co",
+      "authorId": "user-photo",
+      "likes": 4762,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "时尚大片",
+      "categoryKey": "fashion",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "时尚大片"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 时尚大片, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100026,
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "id": "w-lib-027",
+      "title": "创意大片 · 5a71f6cefb6e4c348ec65638",
+      "author": "Game Forge",
+      "authorId": "game-art",
+      "likes": 4899,
+      "modelId": "wf-ec-retouch",
+      "modelName": "EC 精修",
+      "category": "电商主图",
+      "categoryKey": "ec",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "电商主图"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 电商主图, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100027,
+        "width": 500,
+        "height": 667
+      }
+    },
+    {
+      "id": "w-lib-028",
+      "title": "灵感精选 · 60e1bbae8e1e4310afad3e08",
+      "author": "Beauty Luxe",
+      "authorId": "beauty",
+      "likes": 5036,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "空间建筑",
+      "categoryKey": "architecture",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "空间建筑"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 空间建筑, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100028,
+        "width": 500,
+        "height": 897
+      }
+    },
+    {
+      "id": "w-lib-029",
+      "title": "4A 级 KV · 64cb228e466d44328f3724a3",
+      "author": "Lifestyle Co",
+      "authorId": "lifestyle",
+      "likes": 5173,
+      "modelId": "anime-v6",
+      "modelName": "Anime V6",
+      "category": "IP 角色",
+      "categoryKey": "anime",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "IP 角色"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, IP 角色, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100029,
+        "width": 500,
+        "height": 668
+      }
+    },
+    {
+      "id": "w-lib-030",
+      "title": "电商 Hero · 6cd6b2dbef7c4bdaab59c169",
+      "author": "Spart Official",
+      "authorId": "official",
+      "likes": 5310,
+      "modelId": "aw-painting",
+      "modelName": "AWPainting",
+      "category": "概念插画",
+      "categoryKey": "illustration",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "概念插画"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 概念插画, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100030,
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "id": "w-lib-031",
+      "title": "时尚 Editorial · 6dc0ef9ccd714a229ac23758",
+      "author": "Lens Collective",
+      "authorId": "tokyo-lens",
+      "likes": 5447,
+      "modelId": "seedance-2",
+      "modelName": "Seedance 2.0",
+      "category": "视频静帧",
+      "categoryKey": "video",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "视频静帧"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 视频静帧, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100031,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-032",
+      "title": "Spart Luxe · 6eb87635e1e148ac82abd3df",
+      "author": "Brand Atelier",
+      "authorId": "design-lab",
+      "likes": 5584,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "商业摄影",
+      "categoryKey": "photo",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "商业摄影"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 商业摄影, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100032,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-033",
+      "title": "商业主视觉 · 70a8658c35194580b6262acf",
+      "author": "Product Craft",
+      "authorId": "user-ec",
+      "likes": 5721,
+      "modelId": "qwen-image",
+      "modelName": "Qwen-Image",
+      "category": "品牌平面",
+      "categoryKey": "graphic",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "品牌平面"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 品牌平面, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100033,
+        "width": 500,
+        "height": 667
+      }
+    },
+    {
+      "id": "w-lib-034",
+      "title": "品牌 Campaign · 71402e4b3ae64370959fb42c",
+      "author": "Future Frame",
+      "authorId": "future",
+      "likes": 5858,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "时尚大片",
+      "categoryKey": "fashion",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "时尚大片"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 时尚大片, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100034,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-035",
+      "title": "创意大片 · 7680eb8213364a9983195a52",
+      "author": "Art Lab",
+      "authorId": "user-art",
+      "likes": 5995,
+      "modelId": "wf-ec-retouch",
+      "modelName": "EC 精修",
+      "category": "电商主图",
+      "categoryKey": "ec",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "电商主图"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 电商主图, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100035,
+        "width": 500,
+        "height": 745
+      }
+    },
+    {
+      "id": "w-lib-036",
+      "title": "灵感精选 · 7989c1f35d554af3b863a4a7",
+      "author": "Portrait Co",
+      "authorId": "user-photo",
+      "likes": 6132,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "空间建筑",
+      "categoryKey": "architecture",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "空间建筑"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 空间建筑, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100036,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-037",
+      "title": "4A 级 KV · 7c049b938bbf4bd2b10f610d",
+      "author": "Game Forge",
+      "authorId": "game-art",
+      "likes": 6269,
+      "modelId": "anime-v6",
+      "modelName": "Anime V6",
+      "category": "IP 角色",
+      "categoryKey": "anime",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "IP 角色"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, IP 角色, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100037,
+        "width": 500,
+        "height": 686
+      }
+    },
+    {
+      "id": "w-lib-038",
+      "title": "电商 Hero · 7db231d540014473b04a5bea",
+      "author": "Beauty Luxe",
+      "authorId": "beauty",
+      "likes": 6406,
+      "modelId": "aw-painting",
+      "modelName": "AWPainting",
+      "category": "概念插画",
+      "categoryKey": "illustration",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "概念插画"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 概念插画, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100038,
+        "width": 500,
+        "height": 281
+      }
+    },
+    {
+      "id": "w-lib-039",
+      "title": "时尚 Editorial · 806813ab09d04bc9843284a2",
+      "author": "Lifestyle Co",
+      "authorId": "lifestyle",
+      "likes": 6543,
+      "modelId": "seedance-2",
+      "modelName": "Seedance 2.0",
+      "category": "视频静帧",
+      "categoryKey": "video",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "视频静帧"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 视频静帧, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100039,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-040",
+      "title": "Spart Luxe · 84dbd34ad94e41458be2bda1",
+      "author": "Spart Official",
+      "authorId": "official",
+      "likes": 6680,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "商业摄影",
+      "categoryKey": "photo",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "商业摄影"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 商业摄影, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100040,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-041",
+      "title": "商业主视觉 · 86028c995f34447c94b23bbe",
+      "author": "Lens Collective",
+      "authorId": "tokyo-lens",
+      "likes": 6817,
+      "modelId": "qwen-image",
+      "modelName": "Qwen-Image",
+      "category": "品牌平面",
+      "categoryKey": "graphic",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "品牌平面"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 品牌平面, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100041,
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "id": "w-lib-042",
+      "title": "品牌 Campaign · 86ce2c8624b54451bf8a3c6e",
+      "author": "Brand Atelier",
+      "authorId": "design-lab",
+      "likes": 6954,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "时尚大片",
+      "categoryKey": "fashion",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "时尚大片"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 时尚大片, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100042,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-043",
+      "title": "创意大片 · 8a58f88320fc4384a14288ad",
+      "author": "Product Craft",
+      "authorId": "user-ec",
+      "likes": 7091,
+      "modelId": "wf-ec-retouch",
+      "modelName": "EC 精修",
+      "category": "电商主图",
+      "categoryKey": "ec",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "电商主图"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 电商主图, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100043,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-044",
+      "title": "灵感精选 · 8cf4dc353a3243cfbfdb005b",
+      "author": "Future Frame",
+      "authorId": "future",
+      "likes": 7228,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "空间建筑",
+      "categoryKey": "architecture",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "空间建筑"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 空间建筑, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100044,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-045",
+      "title": "4A 级 KV · 8e231fa8af654c168f7c9684",
+      "author": "Art Lab",
+      "authorId": "user-art",
+      "likes": 7365,
+      "modelId": "anime-v6",
+      "modelName": "Anime V6",
+      "category": "IP 角色",
+      "categoryKey": "anime",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "IP 角色"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, IP 角色, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100045,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-046",
+      "title": "电商 Hero · 92cd12953e614d62b0bc4bdd",
+      "author": "Portrait Co",
+      "authorId": "user-photo",
+      "likes": 7502,
+      "modelId": "aw-painting",
+      "modelName": "AWPainting",
+      "category": "概念插画",
+      "categoryKey": "illustration",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "概念插画"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 概念插画, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100046,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-047",
+      "title": "时尚 Editorial · 973c830faf9a46378c0121ec",
+      "author": "Game Forge",
+      "authorId": "game-art",
+      "likes": 7639,
+      "modelId": "seedance-2",
+      "modelName": "Seedance 2.0",
+      "category": "视频静帧",
+      "categoryKey": "video",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "视频静帧"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 视频静帧, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100047,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-048",
+      "title": "Spart Luxe · 98950c7d589a4778be88b108",
+      "author": "Beauty Luxe",
+      "authorId": "beauty",
+      "likes": 7776,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "商业摄影",
+      "categoryKey": "photo",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "商业摄影"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 商业摄影, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100048,
+        "width": 500,
+        "height": 673
+      }
+    },
+    {
+      "id": "w-lib-049",
+      "title": "商业主视觉 · 9e46529cb9bb45c3a3e4f3dd",
+      "author": "Lifestyle Co",
+      "authorId": "lifestyle",
+      "likes": 7913,
+      "modelId": "qwen-image",
+      "modelName": "Qwen-Image",
+      "category": "品牌平面",
+      "categoryKey": "graphic",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "品牌平面"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 品牌平面, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100049,
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "id": "w-lib-050",
+      "title": "品牌 Campaign · 9ff0f330f6bd4fbe9933d6e3",
+      "author": "Spart Official",
+      "authorId": "official",
+      "likes": 8050,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "时尚大片",
+      "categoryKey": "fashion",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "时尚大片"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 时尚大片, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100050,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-051",
+      "title": "创意大片 · a0ade9cf95534d228b033006",
+      "author": "Lens Collective",
+      "authorId": "tokyo-lens",
+      "likes": 8187,
+      "modelId": "wf-ec-retouch",
+      "modelName": "EC 精修",
+      "category": "电商主图",
+      "categoryKey": "ec",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "电商主图"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 电商主图, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100051,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-052",
+      "title": "灵感精选 · a3e8d588d49a40e68c8bfe3c",
+      "author": "Brand Atelier",
+      "authorId": "design-lab",
+      "likes": 8324,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "空间建筑",
+      "categoryKey": "architecture",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "空间建筑"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 空间建筑, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100052,
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "id": "w-lib-053",
+      "title": "4A 级 KV · a77efed4348348ec983271b6",
+      "author": "Product Craft",
+      "authorId": "user-ec",
+      "likes": 8461,
+      "modelId": "anime-v6",
+      "modelName": "Anime V6",
+      "category": "IP 角色",
+      "categoryKey": "anime",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "IP 角色"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, IP 角色, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100053,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-054",
+      "title": "电商 Hero · aa0dffe3c1c040ecb2590a7f",
+      "author": "Future Frame",
+      "authorId": "future",
+      "likes": 8598,
+      "modelId": "aw-painting",
+      "modelName": "AWPainting",
+      "category": "概念插画",
+      "categoryKey": "illustration",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "概念插画"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 概念插画, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100054,
+        "width": 500,
+        "height": 648
+      }
+    },
+    {
+      "id": "w-lib-055",
+      "title": "时尚 Editorial · aa93033f1cb6412c98eb8d55",
+      "author": "Art Lab",
+      "authorId": "user-art",
+      "likes": 8735,
+      "modelId": "seedance-2",
+      "modelName": "Seedance 2.0",
+      "category": "视频静帧",
+      "categoryKey": "video",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "视频静帧"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 视频静帧, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100055,
+        "width": 500,
+        "height": 281
+      }
+    },
+    {
+      "id": "w-lib-056",
+      "title": "Spart Luxe · ace04ed740ca4f42af1c0d38",
+      "author": "Portrait Co",
+      "authorId": "user-photo",
+      "likes": 8872,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "商业摄影",
+      "categoryKey": "photo",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "商业摄影"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 商业摄影, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100056,
+        "width": 480,
+        "height": 642
+      }
+    },
+    {
+      "id": "w-lib-057",
+      "title": "商业主视觉 · adb11d74b19445d0ad03f703",
+      "author": "Game Forge",
+      "authorId": "game-art",
+      "likes": 9009,
+      "modelId": "qwen-image",
+      "modelName": "Qwen-Image",
+      "category": "品牌平面",
+      "categoryKey": "graphic",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "品牌平面"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 品牌平面, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100057,
+        "width": 500,
+        "height": 373
+      }
+    },
+    {
+      "id": "w-lib-058",
+      "title": "品牌 Campaign · avatar2_3",
+      "author": "Beauty Luxe",
+      "authorId": "beauty",
+      "likes": 9146,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "时尚大片",
+      "categoryKey": "fashion",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "时尚大片"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 时尚大片, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100058,
+        "width": 1526,
+        "height": 1526
+      }
+    },
+    {
+      "id": "w-lib-059",
+      "title": "创意大片 · b2bd5b76ba2c470aaac57bb0",
+      "author": "Lifestyle Co",
+      "authorId": "lifestyle",
+      "likes": 9283,
+      "modelId": "wf-ec-retouch",
+      "modelName": "EC 精修",
+      "category": "电商主图",
+      "categoryKey": "ec",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "电商主图"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 电商主图, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100059,
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "id": "w-lib-060",
+      "title": "灵感精选 · b3a0063c2a67432a999fee01",
+      "author": "Spart Official",
+      "authorId": "official",
+      "likes": 9420,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "空间建筑",
+      "categoryKey": "architecture",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "空间建筑"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 空间建筑, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100060,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-061",
+      "title": "4A 级 KV · b74f3732d86449c3bb8e1958",
+      "author": "Lens Collective",
+      "authorId": "tokyo-lens",
+      "likes": 9557,
+      "modelId": "anime-v6",
+      "modelName": "Anime V6",
+      "category": "IP 角色",
+      "categoryKey": "anime",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "IP 角色"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, IP 角色, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100061,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-062",
+      "title": "电商 Hero · b8cb4332208c41279b0fff0e",
+      "author": "Brand Atelier",
+      "authorId": "design-lab",
+      "likes": 9694,
+      "modelId": "aw-painting",
+      "modelName": "AWPainting",
+      "category": "概念插画",
+      "categoryKey": "illustration",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "概念插画"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 概念插画, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100062,
+        "width": 500,
+        "height": 680
+      }
+    },
+    {
+      "id": "w-lib-063",
+      "title": "时尚 Editorial · bac8362d59f24ec180c7c5ae",
+      "author": "Product Craft",
+      "authorId": "user-ec",
+      "likes": 9831,
+      "modelId": "seedance-2",
+      "modelName": "Seedance 2.0",
+      "category": "视频静帧",
+      "categoryKey": "video",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "视频静帧"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 视频静帧, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100063,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-064",
+      "title": "Spart Luxe · cc14c4bb91b8422287aa47d1",
+      "author": "Future Frame",
+      "authorId": "future",
+      "likes": 9968,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "商业摄影",
+      "categoryKey": "photo",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "商业摄影"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 商业摄影, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100064,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-065",
+      "title": "商业主视觉 · d10afa64b2df414bb3adea65",
+      "author": "Art Lab",
+      "authorId": "user-art",
+      "likes": 10105,
+      "modelId": "qwen-image",
+      "modelName": "Qwen-Image",
+      "category": "品牌平面",
+      "categoryKey": "graphic",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "品牌平面"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 品牌平面, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100065,
+        "width": 500,
+        "height": 745
+      }
+    },
+    {
+      "id": "w-lib-066",
+      "title": "品牌 Campaign · d52436b46d7e41d1952c7bd4",
+      "author": "Portrait Co",
+      "authorId": "user-photo",
+      "likes": 10242,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "时尚大片",
+      "categoryKey": "fashion",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "时尚大片"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 时尚大片, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100066,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-067",
+      "title": "创意大片 · d7a8c3aee98d437399ef76e6",
+      "author": "Game Forge",
+      "authorId": "game-art",
+      "likes": 10379,
+      "modelId": "wf-ec-retouch",
+      "modelName": "EC 精修",
+      "category": "电商主图",
+      "categoryKey": "ec",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "电商主图"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 电商主图, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100067,
+        "width": 500,
+        "height": 668
+      }
+    },
+    {
+      "id": "w-lib-068",
+      "title": "灵感精选 · da9e8b0bf9a84e699909491d",
+      "author": "Beauty Luxe",
+      "authorId": "beauty",
+      "likes": 10516,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "空间建筑",
+      "categoryKey": "architecture",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "空间建筑"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 空间建筑, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100068,
+        "width": 480,
+        "height": 642
+      }
+    },
+    {
+      "id": "w-lib-069",
+      "title": "4A 级 KV · dab57cacecbb43cdbc2ce064",
+      "author": "Lifestyle Co",
+      "authorId": "lifestyle",
+      "likes": 10653,
+      "modelId": "anime-v6",
+      "modelName": "Anime V6",
+      "category": "IP 角色",
+      "categoryKey": "anime",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "IP 角色"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, IP 角色, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100069,
+        "width": 500,
+        "height": 745
+      }
+    },
+    {
+      "id": "w-lib-070",
+      "title": "电商 Hero · dba5a1e767c44ed687b2325d",
+      "author": "Spart Official",
+      "authorId": "official",
+      "likes": 10790,
+      "modelId": "aw-painting",
+      "modelName": "AWPainting",
+      "category": "概念插画",
+      "categoryKey": "illustration",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "概念插画"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 概念插画, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100070,
+        "width": 500,
+        "height": 680
+      }
+    },
+    {
+      "id": "w-lib-071",
+      "title": "时尚 Editorial · e10d72eb2c75449d8f28f639",
+      "author": "Lens Collective",
+      "authorId": "tokyo-lens",
+      "likes": 10927,
+      "modelId": "seedance-2",
+      "modelName": "Seedance 2.0",
+      "category": "视频静帧",
+      "categoryKey": "video",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "视频静帧"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 视频静帧, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100071,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-072",
+      "title": "Spart Luxe · e435b1ffc8a444af92d7065a",
+      "author": "Brand Atelier",
+      "authorId": "design-lab",
+      "likes": 11064,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "商业摄影",
+      "categoryKey": "photo",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "商业摄影"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 商业摄影, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100072,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-073",
+      "title": "商业主视觉 · e54564848b014cca9c1d5d57",
+      "author": "Product Craft",
+      "authorId": "user-ec",
+      "likes": 11201,
+      "modelId": "qwen-image",
+      "modelName": "Qwen-Image",
+      "category": "品牌平面",
+      "categoryKey": "graphic",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "品牌平面"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 品牌平面, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100073,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-074",
+      "title": "品牌 Campaign · e5b250190a42434aba04b652",
+      "author": "Future Frame",
+      "authorId": "future",
+      "likes": 11338,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "时尚大片",
+      "categoryKey": "fashion",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "时尚大片"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 时尚大片, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100074,
+        "width": 500,
+        "height": 745
+      }
+    },
+    {
+      "id": "w-lib-075",
+      "title": "创意大片 · e69ba044b63e4633ae833558",
+      "author": "Art Lab",
+      "authorId": "user-art",
+      "likes": 11475,
+      "modelId": "wf-ec-retouch",
+      "modelName": "EC 精修",
+      "category": "电商主图",
+      "categoryKey": "ec",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "电商主图"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 电商主图, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100075,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-076",
+      "title": "灵感精选 · e84277313bb447bba49d4890",
+      "author": "Portrait Co",
+      "authorId": "user-photo",
+      "likes": 11612,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "空间建筑",
+      "categoryKey": "architecture",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "空间建筑"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 空间建筑, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100076,
+        "width": 500,
+        "height": 281
+      }
+    },
+    {
+      "id": "w-lib-077",
+      "title": "4A 级 KV · e99c59aff31347509711553d",
+      "author": "Game Forge",
+      "authorId": "game-art",
+      "likes": 11749,
+      "modelId": "anime-v6",
+      "modelName": "Anime V6",
+      "category": "IP 角色",
+      "categoryKey": "anime",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "IP 角色"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, IP 角色, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100077,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-078",
+      "title": "电商 Hero · eaf32c0228cc4167aaef6ddc",
+      "author": "Beauty Luxe",
+      "authorId": "beauty",
+      "likes": 11886,
+      "modelId": "aw-painting",
+      "modelName": "AWPainting",
+      "category": "概念插画",
+      "categoryKey": "illustration",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "概念插画"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 概念插画, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100078,
+        "width": 500,
+        "height": 680
+      }
+    },
+    {
+      "id": "w-lib-079",
+      "title": "时尚 Editorial · f085fb4f66494d96b9247c64",
+      "author": "Lifestyle Co",
+      "authorId": "lifestyle",
+      "likes": 12023,
+      "modelId": "seedance-2",
+      "modelName": "Seedance 2.0",
+      "category": "视频静帧",
+      "categoryKey": "video",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "视频静帧"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 视频静帧, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100079,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-080",
+      "title": "Spart Luxe · f4dad64be94546b2828f7f05",
+      "author": "Spart Official",
+      "authorId": "official",
+      "likes": 12160,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "商业摄影",
+      "categoryKey": "photo",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "商业摄影"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 商业摄影, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100080,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-081",
+      "title": "商业主视觉 · f5541b13c9574613bac76f27",
+      "author": "Lens Collective",
+      "authorId": "tokyo-lens",
+      "likes": 12297,
+      "modelId": "qwen-image",
+      "modelName": "Qwen-Image",
+      "category": "品牌平面",
+      "categoryKey": "graphic",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "品牌平面"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 品牌平面, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100081,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-082",
+      "title": "品牌 Campaign · f5b2164ac124458dba4d6f63",
+      "author": "Brand Atelier",
+      "authorId": "design-lab",
+      "likes": 12434,
+      "modelId": "flux-2-pro",
+      "modelName": "Flux.2 Pro",
+      "category": "时尚大片",
+      "categoryKey": "fashion",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "时尚大片"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 时尚大片, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100082,
+        "width": 500,
+        "height": 673
+      }
+    },
+    {
+      "id": "w-lib-083",
+      "title": "创意大片 · f999d41d905f49e38c8a6064",
+      "author": "Product Craft",
+      "authorId": "user-ec",
+      "likes": 12571,
+      "modelId": "wf-ec-retouch",
+      "modelName": "EC 精修",
+      "category": "电商主图",
+      "categoryKey": "ec",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "电商主图"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 电商主图, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100083,
+        "width": 500,
+        "height": 500
+      }
+    },
+    {
+      "id": "w-lib-084",
+      "title": "灵感精选 · fd62e6d18b85496a804c6bb8",
+      "author": "Future Frame",
+      "authorId": "future",
+      "likes": 12708,
+      "modelId": "seedream-45",
+      "modelName": "Seedream 4.5",
+      "category": "空间建筑",
+      "categoryKey": "architecture",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "空间建筑"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 空间建筑, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100084,
+        "width": 500,
+        "height": 750
+      }
+    },
+    {
+      "id": "w-lib-085",
+      "title": "4A 级 KV · fe4b43616be6405a8ca1c567",
+      "author": "Art Lab",
+      "authorId": "user-art",
+      "likes": 12845,
+      "modelId": "anime-v6",
+      "modelName": "Anime V6",
+      "category": "IP 角色",
+      "categoryKey": "anime",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "IP 角色"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1634017839464-5c339ebe3fe4?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, IP 角色, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100085,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-086",
+      "title": "电商 Hero · ff9fe11a11594cafa8efc401",
+      "author": "Portrait Co",
+      "authorId": "user-photo",
+      "likes": 12982,
+      "modelId": "aw-painting",
+      "modelName": "AWPainting",
+      "category": "概念插画",
+      "categoryKey": "illustration",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "概念插画"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 概念插画, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100086,
+        "width": 500,
+        "height": 889
+      }
+    },
+    {
+      "id": "w-lib-087",
+      "title": "时尚 Editorial · O1CN01nLXkYz1IZukX19Ugc_",
+      "author": "Game Forge",
+      "authorId": "game-art",
+      "likes": 13119,
+      "modelId": "seedance-2",
+      "modelName": "Seedance 2.0",
+      "category": "视频静帧",
+      "categoryKey": "video",
+      "tags": [
+        "灵感",
+        "Spart 精选",
+        "视频静帧"
+      ],
+      "fallbackImageUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&h=1200&fit=crop",
+      "params": {
+        "prompt": "Spart Luxe commercial visual, 视频静帧, premium editorial",
+        "negative": "blur, watermark, low quality",
+        "sampler": "DPM++ 2M Karras",
+        "steps": 28,
+        "cfg": 7,
+        "seed": 100087,
+        "width": 96,
+        "height": 40
+      }
+    }
+  ]
+}

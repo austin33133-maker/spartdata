@@ -1,0 +1,54 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: spartdata-mysql
+    restart: unless-stopped
+    command:
+      - --character-set-server=utf8mb4
+      - --collation-server=utf8mb4_unicode_ci
+      - --max_connections=1000
+      - --innodb_buffer_pool_size=512M
+      - --innodb_flush_log_at_trx_commit=2
+      - --slow_query_log=1
+      - --long_query_time=2
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-spartdata_newapi}
+      MYSQL_USER: ${MYSQL_USER:-spartapi}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - spartdata_mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p${MYSQL_ROOT_PASSWORD}"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  new-api:
+    image: calciumion/new-api:latest
+    container_name: spartdata-newapi
+    restart: unless-stopped
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      SQL_DSN: ${MYSQL_USER:-spartapi}:${MYSQL_PASSWORD}@tcp(mysql:3306)/${MYSQL_DATABASE:-spartdata_newapi}?charset=utf8mb4&parseTime=True&loc=Local
+      SESSION_SECRET: ${SESSION_SECRET}
+      TZ: Asia/Tokyo
+      GLOBAL_WEB_RATE_LIMIT: ${GLOBAL_WEB_RATE_LIMIT:-2000}
+      GLOBAL_WEB_RATE_LIMIT_DURATION: ${GLOBAL_WEB_RATE_LIMIT_DURATION:-180}
+      GLOBAL_API_RATE_LIMIT: ${GLOBAL_API_RATE_LIMIT:-2000}
+      GLOBAL_API_RATE_LIMIT_DURATION: ${GLOBAL_API_RATE_LIMIT_DURATION:-180}
+      CRITICAL_RATE_LIMIT: ${CRITICAL_RATE_LIMIT:-200}
+      CRITICAL_RATE_LIMIT_DURATION: ${CRITICAL_RATE_LIMIT_DURATION:-600}
+      GENERATE_DEFAULT_TOKEN: "true"
+    ports:
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - /opt/spartdata-newapi/data:/data
+      - /opt/spartdata-newapi/logs:/app/logs
+
+volumes:
+  spartdata_mysql_data:

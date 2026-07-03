@@ -1,0 +1,23 @@
+{
+  "name": "Monocle",
+  "version": 1,
+  "mode": "light",
+  "tokens": {
+    "accent": "#C45C3E",
+    "accentHover": "#D4735A",
+    "background": "#F4F1EA",
+    "surface": "#FFFCF7",
+    "surfaceElevated": "#FFFFFF",
+    "border": "#E5DFD3",
+    "textPrimary": "#2A2A28",
+    "textSecondary": "#6B6560",
+    "tabActive": "#FFFCF7",
+    "tabInactive": "#F4F1EA",
+    "tabHover": "#EDE8DE",
+    "toolbar": "#F4F1EA",
+    "link": "#C45C3E",
+    "selection": "#C45C3E22"
+  },
+  "chrome": { "frameColor": "#F4F1EA", "showAccentInTabStrip": true },
+  "meta": { "author": "Prism Design", "tags": ["designer", "light", "editorial"] }
+}

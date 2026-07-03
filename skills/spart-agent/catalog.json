@@ -1,0 +1,494 @@
+{
+  "name": "spart-agent",
+  "version": "2.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "Spart Data",
+    "email": "austin33133@gmail.com",
+    "url": "https://www.spartdata.com"
+  },
+  "originalWork": true,
+  "description": "Spart Agent Skills v2 — per-skill Agent flows, variants, methodology (17 skills). Maintainer: austin33133@gmail.com",
+  "categories": [
+    { "id": "brand", "label": "品牌设计", "description": "定位 · Logo · IP · VI · 3D Icon" },
+    { "id": "ecom", "label": "电商营销", "description": "主图 · 详情页 · 套图 · 小红书" },
+    { "id": "poster", "label": "海报设计", "description": "活动 KV · 社媒物料 · 创意字体" },
+    { "id": "music", "label": "音乐制作", "description": "专辑封面 · 动态视觉 · 产品短片" }
+  ],
+  "featuredHome": ["logo-minimal", "ecom-main", "poster-campaign", "music-visual"],
+  "canvasSidebar": [
+    "logo-minimal",
+    "brand-ip",
+    "ecom-main",
+    "ecom-detail",
+    "poster-campaign",
+    "social-poster",
+    "music-visual",
+    "video-loop"
+  ],
+  "skills": [
+    {
+      "id": "logo-minimal",
+      "title": "极简高级感 Logo",
+      "description": "字母标 + 单色/反白应用示意",
+      "category": "品牌设计",
+      "categoryId": "brand",
+      "prompt": "极简高级感英文 Logo，字母标，黑白与单色应用示意，适合 DTC 品牌",
+      "seed": "w-poster",
+      "runtime": {
+        "mode": "image",
+        "agentName": "Logo 设计专家",
+        "agentTitle": "品牌 Logo 设计专家已接手",
+        "sessionTitle": "Logo 设计",
+        "intro": "品牌名已知，直接为你生成三个方向的 Logo：字母标、徽章标、图形标。{{prompt}}",
+        "directGenerate": true,
+        "defaultModel": "seedream-45",
+        "defaultRatio": "1:1",
+        "promptEnrich": ["flat vector", "scalable brand mark", "white background"],
+        "methodology": ["先收敛品牌名与行业调性", "三方向并行试稿：字标 / 徽章 / 图形", "输出可反白、可单色应用的矢量感结果"],
+        "deliverables": ["3 个 Logo 方向稿", "主标推荐 + 应用场景示意", "黑白 / 反白版本提示"],
+        "constraints": ["避免复杂渐变与不可缩放细节", "小尺寸 favicon 仍需可识别", "不抄袭知名品牌字形"],
+        "examples": ["@极简高级感 Logo 品牌名 NOVA，科技 DTC，冷静灰黑"],
+        "variants": [
+          { "id": "wordmark", "label": "方向 A · 字母标", "labelKey": "variantWordmark", "suffix": "，minimalist wordmark logo, flat vector, clean typography, white background" },
+          { "id": "emblem", "label": "方向 B · 徽章标", "labelKey": "variantEmblem", "suffix": "，circular emblem badge logo, stamp style, balanced composition, white background" },
+          { "id": "icon", "label": "方向 C · 图形标", "labelKey": "variantIcon", "suffix": "，abstract icon mark, geometric symbol, modern app icon style, white background" }
+        ]
+      }
+    },
+    {
+      "id": "brand-ip",
+      "title": "专属品牌 IP 设计",
+      "description": "角色设定、表情包与周边延展",
+      "category": "品牌设计",
+      "categoryId": "brand",
+      "prompt": "为品牌设计专属 IP：主角色、表情包、配色与周边延展方向",
+      "seed": "w-fox",
+      "runtime": {
+        "mode": "image",
+        "agentName": "品牌 IP 主理人",
+        "agentTitle": "品牌 IP 设计专家已接手",
+        "sessionTitle": "IP 角色设计",
+        "intro": "收到，我会为你的品牌定制 IP：主角色、表情体系、周边延展三个方向一起出。{{prompt}}",
+        "directGenerate": true,
+        "defaultModel": "seedream-45",
+        "promptEnrich": ["consistent character design", "brand mascot", "clean background"],
+        "methodology": ["定义角色性格与目标受众", "主角色立绘定调", "表情/姿态延展 + 周边应用示意"],
+        "deliverables": ["主角色设定图", "表情包/姿态延展", "周边延展示意（贴纸/包装）"],
+        "constraints": ["角色轮廓清晰可量产", "配色不超过 4 主色", "避免与知名 IP 撞脸"],
+        "examples": ["@专属品牌 IP 设计 咖啡品牌，治愈系狐狸店员"],
+        "variants": [
+          { "id": "hero", "label": "主角色立绘", "suffix": "，full body mascot character sheet, front view, friendly expression, brand colors" },
+          { "id": "emoji", "label": "表情包九宫格", "suffix": "，9-grid emoji sticker pack, same character, varied expressions, cute flat style" },
+          { "id": "merch", "label": "周边延展示意", "suffix": "，merchandise mockup: tote bag, sticker, cup, same IP character, cohesive branding" }
+        ]
+      }
+    },
+    {
+      "id": "brand-strategy",
+      "title": "品牌定位策略",
+      "description": "人群、调性、视觉方向一句话收敛",
+      "category": "品牌设计",
+      "categoryId": "brand",
+      "prompt": "梳理品牌定位：目标人群、品牌调性、竞品差异与视觉关键词，输出策略摘要",
+      "seed": "w-fashion1",
+      "runtime": {
+        "mode": "image",
+        "agentName": "品牌策略顾问",
+        "agentTitle": "品牌策略顾问已接手",
+        "sessionTitle": "品牌定位策略",
+        "intro": "我们先对齐人群、调性与视觉关键词，再为你生成 3 张情绪板方向。{{prompt}}",
+        "stepTemplate": "brand-strategy",
+        "defaultAnswers": { "audience": "genz", "tone": "minimal", "visual": "mono" },
+        "defaultModel": "seedream-45",
+        "promptEnrich": ["brand mood board", "visual direction board"],
+        "methodology": ["人群画像 → 调性形容词 → 视觉关键词", "竞品差异一句话", "输出可执行的视觉情绪板"],
+        "deliverables": ["策略摘要（人群/调性/差异）", "3 张视觉情绪板", "可落地的视觉关键词列表"],
+        "constraints": ["策略必须可转化为视觉", "避免空泛形容词堆砌"],
+        "examples": ["@品牌定位策略 新消费茶饮，一二线白领，健康轻负担"]
+      }
+    },
+    {
+      "id": "brand-kit",
+      "title": "品牌视觉识别 VI",
+      "description": "Logo、主色、辅助图形与应用规范",
+      "category": "品牌设计",
+      "categoryId": "brand",
+      "prompt": "输出品牌 VI 套件：主 Logo、辅助图形、标准色与应用场景示意",
+      "seed": "w-poster",
+      "runtime": {
+        "mode": "image",
+        "agentName": "VI 系统设计师",
+        "agentTitle": "品牌 VI 设计师已接手",
+        "sessionTitle": "VI 视觉识别",
+        "intro": "直接输出 VI 三件套：主 Logo、标准色卡、应用场景示意。{{prompt}}",
+        "directGenerate": true,
+        "defaultModel": "seedream-45",
+        "promptEnrich": ["brand identity system", "VI kit", "clean layout"],
+        "methodology": ["主 Logo 定稿", "标准色 + 辅助图形", "名片/包装/社媒模板示意"],
+        "deliverables": ["主 Logo 稿", "标准色板示意", "2–3 个应用场景 mockup"],
+        "constraints": ["色彩系统可复现", "Logo 安全区留白明确"],
+        "examples": ["@品牌视觉识别 VI 户外品牌 MOUNT，森林绿 + 岩灰"],
+        "variants": [
+          { "id": "logo", "label": "主 Logo", "labelKey": "variantWordmark", "suffix": "，primary logo lockup, vector style, clear space, white background" },
+          { "id": "palette", "label": "标准色卡", "labelKey": "variantEmblem", "suffix": "，brand color palette swatches, primary secondary accent, hex labels style" },
+          { "id": "mockup", "label": "应用示意", "labelKey": "variantIcon", "suffix": "，VI application mockup: business card, packaging, social template, cohesive branding" }
+        ]
+      }
+    },
+    {
+      "id": "3d-icon",
+      "title": "3D Icon 设计",
+      "description": "产品界面与品牌场景的立体图标",
+      "category": "品牌设计",
+      "categoryId": "brand",
+      "prompt": "3D Icon 套装，圆润材质，柔和光影，适合 App 与品牌官网",
+      "seed": "w-ui",
+      "runtime": {
+        "mode": "image",
+        "agentName": "3D Icon 设计师",
+        "agentTitle": "3D Icon 专家已接手",
+        "sessionTitle": "3D Icon 套装",
+        "intro": "为同一主题输出 3 种材质风格的 3D Icon，适合 App 与官网。{{prompt}}",
+        "directGenerate": true,
+        "defaultModel": "seedream-45",
+        "defaultRatio": "1:1",
+        "promptEnrich": ["3D icon set", "soft shadow", "isolated on white"],
+        "methodology": ["统一透视与光源", "三种材质方向试稿", "保持系列化圆角语言"],
+        "deliverables": ["3 个 3D Icon 方向", "统一光感与透视", "可 UI 缩放的简洁造型"],
+        "constraints": ["避免过度细节", "小尺寸仍可读"],
+        "examples": ["@3D Icon 设计 金融科技 App，钱包/卡片/安全盾"],
+        "variants": [
+          { "id": "clay", "label": "粘土质感", "suffix": "，clay 3D icon, soft matte material, pastel color, studio lighting" },
+          { "id": "glass", "label": "玻璃渐变", "suffix": "，glass morphism 3D icon, frosted glass, subtle gradient, premium UI" },
+          { "id": "metal", "label": "金属高光", "suffix": "，metallic 3D icon, brushed metal highlights, tech product style" }
+        ]
+      }
+    },
+    {
+      "id": "brand-visual",
+      "title": "高阶品牌视觉全案",
+      "description": "主 KV、辅助图形、全渠道物料",
+      "category": "品牌设计",
+      "categoryId": "brand",
+      "prompt": "高阶品牌视觉全案：主 KV、辅助图形、线上线下应用场景延展",
+      "seed": "w-fashion1",
+      "runtime": {
+        "mode": "image",
+        "agentName": "品牌视觉总监",
+        "agentTitle": "品牌视觉总监已接手",
+        "sessionTitle": "品牌视觉全案",
+        "intro": "全案模式：先确认渠道与 KV 构图，再生成符合品牌的主视觉。{{prompt}}",
+        "stepTemplate": "brand-visual",
+        "defaultAnswers": { "channel": "launch", "hero": "product", "ratio": "16:9" },
+        "defaultModel": "seedream-45",
+        "promptEnrich": ["brand key visual", "campaign master art"],
+        "methodology": ["渠道 → KV 构图 → 画幅", "主视觉 + 辅助图形延展", "线上下物料一致性"],
+        "deliverables": ["主 KV 稿", "辅助图形元素", "延展应用建议"],
+        "constraints": ["标题区留白可排版", "品牌色占比可控"],
+        "examples": ["@高阶品牌视觉全案 春季新品发布，轻奢美妆"]
+      }
+    },
+    {
+      "id": "3d-ip",
+      "title": "3D IP 角色",
+      "description": "卡通角色三视图与周边示意",
+      "category": "品牌设计",
+      "categoryId": "brand",
+      "prompt": "3D 卡通 IP 角色，三视图，明亮配色，适合周边与盲盒延展",
+      "seed": "w-fox",
+      "runtime": {
+        "mode": "image",
+        "agentName": "3D IP 建模导演",
+        "agentTitle": "3D IP 角色专家已接手",
+        "sessionTitle": "3D IP 角色",
+        "intro": "输出 3D 卡通 IP 三件套：正面主视图、转身动态、表情设定。{{prompt}}",
+        "directGenerate": true,
+        "defaultModel": "seedream-45",
+        "promptEnrich": ["3D cartoon character", "blind box style", "bright colors"],
+        "methodology": ["正面定比例", "三视图/转身", "表情与周边量产友好"],
+        "deliverables": ["正面主视图", "三视图/转身", "表情设定 sheet"],
+        "constraints": ["结构适合盲盒量产", "色块分明易涂装"],
+        "examples": ["@3D IP 角色 太空探险猫，Q 版比例"],
+        "variants": [
+          { "id": "front", "label": "正面主视图", "suffix": "，3D cartoon character front view, full body, cute proportions, studio render" },
+          { "id": "turn", "label": "三视图", "suffix": "，3D character turnaround sheet, front side back views, consistent proportions" },
+          { "id": "face", "label": "表情设定", "suffix": "，expression sheet, same 3D character, happy surprised cool sleepy, sticker style" }
+        ]
+      }
+    },
+    {
+      "id": "ecom-main",
+      "title": "电商商品主图",
+      "description": "白底主图 + 场景图，统一光感",
+      "category": "电商营销",
+      "categoryId": "ecom",
+      "prompt": "生成白底电商主图与场景图，统一品牌光感与材质，适合淘宝/亚马逊",
+      "seed": "w-product2",
+      "runtime": {
+        "mode": "image",
+        "agentName": "电商主图摄影师",
+        "agentTitle": "电商主图专家已接手",
+        "sessionTitle": "电商主图",
+        "intro": "直接出双主图：纯白底上架图 + 生活方式场景图，光感统一。{{prompt}}",
+        "directGenerate": true,
+        "defaultModel": "seedream-45",
+        "defaultRatio": "1:1",
+        "promptEnrich": ["e-commerce product photography", "consistent brand lighting"],
+        "methodology": ["白底图满足平台规范", "场景图讲使用情境", "光感/材质两套一致"],
+        "deliverables": ["白底主图", "场景主图", "可上架的 1:1 画幅"],
+        "constraints": ["产品比例真实", "白底无脏边", "场景不抢产品"],
+        "examples": ["@电商商品主图 无线耳机，哑光黑，淘宝主图"],
+        "variants": [
+          { "id": "white", "label": "白底主图", "ratio": "1:1", "suffix": "，pure white background product hero shot, studio softbox, e-commerce listing, sharp details" },
+          { "id": "lifestyle", "label": "场景主图", "ratio": "1:1", "suffix": "，lifestyle scene product shot, natural context, same product same lighting style" }
+        ]
+      }
+    },
+    {
+      "id": "ecom-detail",
+      "title": "电商详情页架构",
+      "description": "卖点层级、信任背书、购买理由串联",
+      "category": "电商营销",
+      "categoryId": "ecom",
+      "prompt": "规划电商详情页视觉架构：首屏卖点、信任背书、规格对比与下单引导区块",
+      "seed": "w-sneaker",
+      "runtime": {
+        "mode": "image",
+        "agentName": "详情页架构师",
+        "agentTitle": "电商详情页专家已接手",
+        "sessionTitle": "详情页架构",
+        "intro": "先对齐品类、首屏卖点与信任背书，再生成详情首屏视觉稿。{{prompt}}",
+        "stepTemplate": "ecom-detail",
+        "defaultAnswers": { "category": "beauty", "selling": "feature", "trust": "badge" },
+        "defaultModel": "seedream-45",
+        "defaultRatio": "3:4",
+        "promptEnrich": ["e-commerce detail page hero section", "conversion-focused layout"],
+        "methodology": ["首屏一个核心卖点", "信任元素层级", "引导区块节奏"],
+        "deliverables": ["详情首屏 KV", "卖点层级建议", "信任背书区示意"],
+        "constraints": ["首屏 3 秒内读懂卖点", "移动端竖版优先"],
+        "examples": ["@电商详情页架构 抗老精华，成分党，天猫详情"]
+      }
+    },
+    {
+      "id": "ecom-set",
+      "title": "电商套图批量",
+      "description": "主图/场景/卖点图一套出齐",
+      "category": "电商营销",
+      "categoryId": "ecom",
+      "prompt": "为同一 SKU 批量输出电商套图：白底主图、场景图、卖点特写，风格统一",
+      "seed": "w-product1",
+      "runtime": {
+        "mode": "image",
+        "agentName": "电商套图策划",
+        "agentTitle": "电商套图批量专家已接手",
+        "sessionTitle": "电商套图",
+        "intro": "同一 SKU 四套齐出：白底主图、场景图、卖点特写、对比/规格视觉。{{prompt}}",
+        "directGenerate": true,
+        "defaultModel": "seedream-45",
+        "promptEnrich": ["same SKU consistent style", "e-commerce image set"],
+        "methodology": ["统一 SKU 与光感", "四张图分工明确", "风格/色温一致"],
+        "deliverables": ["白底主图", "场景图", "卖点特写", "规格/对比图"],
+        "constraints": ["四张图产品一致", "文字区留白可后期排版"],
+        "examples": ["@电商套图批量 智能手表，运动场景"],
+        "variants": [
+          { "id": "main", "label": "白底主图", "ratio": "1:1", "suffix": "，white background hero, e-commerce main image" },
+          { "id": "scene", "label": "场景图", "ratio": "1:1", "suffix": "，lifestyle usage scene, same product" },
+          { "id": "detail", "label": "卖点特写", "ratio": "1:1", "suffix": "，macro feature highlight, key selling point visual" },
+          { "id": "compare", "label": "规格对比", "ratio": "1:1", "suffix": "，size comparison or spec infographic style, clean layout" }
+        ]
+      }
+    },
+    {
+      "id": "xiaohongshu",
+      "title": "小红书种草视觉",
+      "description": "封面、九宫格、笔记配图风格",
+      "category": "电商营销",
+      "categoryId": "ecom",
+      "prompt": "小红书种草笔记视觉：封面标题、奶油色调、手持场景，突出产品卖点",
+      "seed": "w-cosmetics",
+      "runtime": {
+        "mode": "image",
+        "agentName": "小红书视觉策划",
+        "agentTitle": "小红书种草专家已接手",
+        "sessionTitle": "小红书种草",
+        "intro": "种草笔记三件套：封面、手持场景、九宫格排版示意，奶油色调统一。{{prompt}}",
+        "directGenerate": true,
+        "defaultModel": "seedream-45",
+        "defaultRatio": "3:4",
+        "promptEnrich": ["xiaohongshu style", "cream aesthetic", "authentic UGC feel"],
+        "methodology": ["封面标题区留白", "真实手持/使用场景", "九宫格风格统一"],
+        "deliverables": ["笔记封面", "手持场景图", "九宫格排版示意"],
+        "constraints": ["避免过度广告感", "封面可读性优先"],
+        "examples": ["@小红书种草视觉 防晒霜，通勤白领，测评笔记"],
+        "variants": [
+          { "id": "cover", "label": "笔记封面", "ratio": "3:4", "suffix": "，xiaohongshu note cover, big title area, cream tone, product hero" },
+          { "id": "hand", "label": "手持场景", "ratio": "3:4", "suffix": "，hand holding product, natural window light, authentic lifestyle" },
+          { "id": "grid", "label": "九宫格示意", "ratio": "1:1", "suffix": "，9-grid collage layout mockup, cohesive color grading, social feed style" }
+        ]
+      }
+    },
+    {
+      "id": "poster-campaign",
+      "title": "商业活动海报",
+      "description": "大促 KV、节日营销主视觉",
+      "category": "海报设计",
+      "categoryId": "poster",
+      "prompt": "商业活动海报，大标题排版，节日营销主视觉，高对比配色，适合 618/双11",
+      "seed": "w-fashion1",
+      "runtime": {
+        "mode": "image",
+        "agentName": "活动 KV 设计师",
+        "agentTitle": "商业海报专家已接手",
+        "sessionTitle": "活动海报",
+        "intro": "大促 KV 双方向：冲击型大标题 / 轻奢质感，先出两稿再选。{{prompt}}",
+        "directGenerate": true,
+        "defaultModel": "seedream-45",
+        "defaultRatio": "3:4",
+        "promptEnrich": ["commercial campaign poster", "bold typography", "high conversion visual"],
+        "methodology": ["活动类型 → 风格 → 画幅", "标题区强烈层级", "促销信息可读"],
+        "deliverables": ["2 个 KV 方向", "标题排版层级", "促销信息区示意"],
+        "constraints": ["3 秒读懂活动主题", "留足文案排版区"],
+        "examples": ["@商业活动海报 618 美妆大促，满减 300-50"],
+        "variants": [
+          { "id": "bold", "label": "冲击大标题", "ratio": "3:4", "suffix": "，bold sale poster, huge typography, high contrast, promo KV" },
+          { "id": "premium", "label": "轻奢质感", "ratio": "3:4", "suffix": "，premium campaign poster, elegant layout, subtle luxury texture" }
+        ]
+      }
+    },
+    {
+      "id": "social-poster",
+      "title": "社交媒体推广",
+      "description": "朋友圈 1:1、社群 16:9、多尺寸延展",
+      "category": "海报设计",
+      "categoryId": "poster",
+      "prompt": "同一产品延展多尺寸社媒海报：朋友圈 1:1、社群 16:9，平台表达差异化",
+      "seed": "w-food",
+      "runtime": {
+        "mode": "image",
+        "agentName": "社媒物料设计师",
+        "agentTitle": "社媒推广专家已接手",
+        "sessionTitle": "社媒推广",
+        "intro": "同一创意延展三种画幅：1:1 朋友圈、16:9 社群、9:16 竖屏 Story。{{prompt}}",
+        "directGenerate": true,
+        "defaultModel": "seedream-45",
+        "promptEnrich": ["social media marketing", "consistent campaign across formats"],
+        "methodology": ["核心创意不变", "按画幅重排层级", "平台安全区考虑"],
+        "deliverables": ["1:1 方图", "16:9 横版", "9:16 竖版"],
+        "constraints": ["品牌色一致", "小图仍可读主标题"],
+        "examples": ["@社交媒体推广 新口味酸奶，年轻家庭"],
+        "variants": [
+          { "id": "square", "label": "1:1 朋友圈", "ratio": "1:1", "suffix": "，square social poster 1:1, WeChat moments style" },
+          { "id": "landscape", "label": "16:9 社群", "ratio": "16:9", "suffix": "，landscape social banner 16:9, community group header" },
+          { "id": "story", "label": "9:16 竖屏", "ratio": "9:16", "suffix": "，vertical story poster 9:16, mobile full bleed" }
+        ]
+      }
+    },
+    {
+      "id": "font-design",
+      "title": "创意字体设计",
+      "description": "中英文字标、标题字与 Logo 字体",
+      "category": "海报设计",
+      "categoryId": "poster",
+      "prompt": "创意字体设计：中文标题字或 Logo 字标，有记忆点，适合海报主标题",
+      "seed": "w-poster",
+      "runtime": {
+        "mode": "image",
+        "agentName": "字体设计顾问",
+        "agentTitle": "创意字体专家已接手",
+        "sessionTitle": "创意字体",
+        "intro": "三个字标方向：现代黑体、展示型粗字、书法韵味 —— 适合海报主标题。{{prompt}}",
+        "directGenerate": true,
+        "defaultModel": "seedream-45",
+        "defaultRatio": "1:1",
+        "promptEnrich": ["custom typography", "display type", "poster title"],
+        "methodology": ["识别性 > 装饰性", "三字标方向试稿", "与海报构图匹配"],
+        "deliverables": ["3 个字标/标题字方向", "笔画特征说明", "海报搭配建议"],
+        "constraints": ["中文笔画清晰", "避免无法阅读的过度变形"],
+        "examples": ["@创意字体设计 标题「鲜氧开跑」，运动饮料海报"],
+        "variants": [
+          { "id": "modern", "label": "现代黑体", "suffix": "，modern bold Chinese display typography, clean geometric strokes, poster title" },
+          { "id": "display", "label": "展示粗字", "suffix": "，heavy display type, impactful poster headline, high contrast" },
+          { "id": "calligraphy", "label": "书法韵味", "suffix": "，calligraphy-inspired Chinese title, elegant brush energy, controlled readability" }
+        ]
+      }
+    },
+    {
+      "id": "arch-viz",
+      "title": "建筑创意可视化",
+      "description": "概念建筑与空间氛围渲染",
+      "category": "海报设计",
+      "categoryId": "poster",
+      "prompt": "创意建筑概念图，极简线条，蓝天自然光，杂志级构图",
+      "seed": "w-arch",
+      "runtime": {
+        "mode": "image",
+        "agentName": "建筑可视化专家",
+        "agentTitle": "建筑创意可视化专家已接手",
+        "sessionTitle": "建筑可视化",
+        "intro": "先确认建筑类型与氛围光线，再出杂志级概念渲染。{{prompt}}",
+        "stepTemplate": "arch-viz",
+        "defaultAnswers": { "building": "residential", "atmosphere": "daylight", "ratio": "16:9" },
+        "defaultModel": "seedream-45",
+        "promptEnrich": ["architectural visualization", "editorial composition"],
+        "methodology": ["类型 → 氛围 → 画幅", "构图遵循三分/对称", "材质真实但概念可大胆"],
+        "deliverables": ["概念渲染图", "氛围光感说明", "构图裁切建议"],
+        "constraints": ["透视正确", "人物/车辆比例合理"],
+        "examples": ["@建筑创意可视化 滨水文化中心，玻璃与混凝土"]
+      }
+    },
+    {
+      "id": "music-visual",
+      "title": "专辑封面设计",
+      "description": "唱片封面 + 动态视觉氛围",
+      "category": "音乐制作",
+      "categoryId": "music",
+      "prompt": "音乐专辑封面与动态视觉，节奏感，霓虹与胶片质感",
+      "seed": "w-video-frame",
+      "runtime": {
+        "mode": "image",
+        "agentName": "专辑视觉设计师",
+        "agentTitle": "专辑封面专家已接手",
+        "sessionTitle": "专辑封面",
+        "intro": "三个封面方向：霓虹电子、胶片抽象、极简字标 —— 匹配你的音乐气质。{{prompt}}",
+        "directGenerate": true,
+        "defaultModel": "seedream-45",
+        "defaultRatio": "1:1",
+        "promptEnrich": ["album cover art", "square format", "music visual identity"],
+        "methodology": ["听感 → 视觉隐喻", "三风格并行", "留足艺人/曲名排版区"],
+        "deliverables": ["3 张封面方向", "配色/质感说明", "动态封面延展建议"],
+        "constraints": ["1:1 唱片规范", "小图缩略可识别"],
+        "examples": ["@专辑封面设计 独立电子乐，冷色霓虹，曲名「夜航」"],
+        "variants": [
+          { "id": "neon", "label": "霓虹电子", "ratio": "1:1", "suffix": "，neon electronic album cover, cyber glow, square vinyl format" },
+          { "id": "film", "label": "胶片抽象", "ratio": "1:1", "suffix": "，abstract album art, film grain texture, moody colors, analog feel" },
+          { "id": "minimal", "label": "极简字标", "ratio": "1:1", "suffix": "，minimal typographic album cover, bold title area, clean background" }
+        ]
+      }
+    },
+    {
+      "id": "video-loop",
+      "title": "产品展示短片",
+      "description": "慢推镜头 + 电影感光效",
+      "category": "音乐制作",
+      "categoryId": "music",
+      "prompt": "产品展示短视频，慢推镜头，电影感侧光，适合循环背景",
+      "seed": "w-video-frame",
+      "runtime": {
+        "mode": "video",
+        "agentName": "产品影像导演",
+        "agentTitle": "产品短片导演已接手",
+        "sessionTitle": "产品展示短片",
+        "intro": "短片模式：确认用途、镜头运动与画幅，再进入视频生成器。{{prompt}}",
+        "stepTemplate": "video-product",
+        "defaultAnswers": { "usage": "loop", "motion": "slow", "ratio": "16:9" },
+        "defaultModel": "happyhorse-1.1",
+        "promptEnrich": ["cinematic product video", "loop-friendly", "soft rim light"],
+        "methodology": ["用途决定节奏", "慢推/环绕/微距三选一", "循环点首尾衔接"],
+        "deliverables": ["视频生成参数", "镜头运动说明", "画幅与模型推荐"],
+        "constraints": ["产品主体始终清晰", "循环无明显跳帧"],
+        "examples": ["@产品展示短片 香水瓶，官网背景循环"]
+      }
+    }
+  ]
+}

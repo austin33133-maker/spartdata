@@ -1,0 +1,88 @@
+{
+  "platforms": ["Rakuten", "Amazon JP", "Shopify", "Temu"],
+  "metrics": [
+    {
+      "value": "24+",
+      "label": {
+        "en": "EC showcase styles",
+        "ja": "EC 実例スタイル",
+        "zh-CN": "电商实拍风格",
+        "zh-TW": "電商實拍風格"
+      }
+    },
+    {
+      "value": "2048px",
+      "label": {
+        "en": "Listing-grade output",
+        "ja": "掲載グレード出力",
+        "zh-CN": "上架级清晰度",
+        "zh-TW": "上架級清晰度"
+      }
+    },
+    {
+      "value": "Tokyo",
+      "label": {
+        "en": "AWS AP-Northeast-1",
+        "ja": "AWS 東京リージョン",
+        "zh-CN": "AWS 东京节点",
+        "zh-TW": "AWS 東京節點"
+      }
+    },
+    {
+      "value": "1-click",
+      "label": {
+        "en": "Remix same prompt & model",
+        "ja": "同款 prompt ワンクリック",
+        "zh-CN": "同款 prompt 一键复刻",
+        "zh-TW": "同款 prompt 一鍵復刻"
+      }
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "apparel",
+      "quote": {
+        "en": "We stopped weekend studio shoots for new SKUs. Four listing images in one sitting.",
+        "ja": "新 SKU のスタジオ撮影をやめた。週末に4枚まとめて掲載用まで出せる。",
+        "zh-CN": "新 SKU 不再周末约棚拍，一次出 4 张主图直接上架。",
+        "zh-TW": "新 SKU 不再週末約棚拍，一次出 4 張主圖直接上架。"
+      },
+      "role": {
+        "en": "Apparel EC operator · Kansai",
+        "ja": "アパレル EC 運営 · 関西",
+        "zh-CN": "服饰电商运营 · 关西",
+        "zh-TW": "服飾電商運營 · 關西"
+      }
+    },
+    {
+      "id": "beauty",
+      "quote": {
+        "en": "Cosmetics hero shots used to cost ¥15k per set. Remix gets us 80% there in minutes.",
+        "ja": "コスメ主图は1セット1.5万円だった。同款で数分、8割の完成度まで行ける。",
+        "zh-CN": "美妆主图以前一套 ¥1.5 万，同款几分钟到八成可用。",
+        "zh-TW": "美妝主圖以前一套 ¥1.5 萬，同款幾分鐘到八成可用。"
+      },
+      "role": {
+        "en": "Beauty brand · cross-border",
+        "ja": "コスメブランド · 越境 EC",
+        "zh-CN": "美妆品牌 · 跨境",
+        "zh-TW": "美妝品牌 · 跨境"
+      }
+    },
+    {
+      "id": "dtc",
+      "quote": {
+        "en": "Pro queue paid for itself week one — ad creatives and PDP images from one quota.",
+        "ja": "Pro キューは1週間で元が取れた。広告と PDP を同じ quota で回せる。",
+        "zh-CN": "Pro 队列第一周就回本，广告图和详情页共用 quota。",
+        "zh-TW": "Pro 佇列第一週就回本，廣告圖和詳情頁共用 quota。"
+      },
+      "role": {
+        "en": "DTC founder · US",
+        "ja": "DTC 創業者 · US",
+        "zh-CN": "DTC 创始人 · 美国",
+        "zh-TW": "DTC 創辦人 · 美國"
+      }
+    }
+  ]
+}

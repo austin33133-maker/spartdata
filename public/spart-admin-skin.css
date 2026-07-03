@@ -1,0 +1,82 @@
+/**
+ * New API admin iframe skin — shares Module 10 tokens with Spart Studio.
+ * Injected into same-origin /dashboard iframe from AdminCockpitFrame.
+ */
+:root {
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --foreground: #18181b;
+  --border: #e4e4e7;
+  --bg-muted: #fafafa;
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.04);
+  --dur-fast: 150ms;
+  --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body {
+  font-family: "Noto Sans JP", "Inter", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", sans-serif !important;
+  line-height: 1.7 !important;
+  font-feature-settings: "palt" !important;
+  color: #18181b !important;
+}
+
+.semi-table-row,
+.ant-table-row,
+table tbody tr {
+  min-height: 48px !important;
+}
+
+.semi-table-row:hover,
+.ant-table-tbody > tr:hover > td,
+table tbody tr:hover {
+  background: var(--bg-muted) !important;
+}
+
+.semi-table,
+.ant-table,
+table {
+  border-collapse: separate !important;
+  border-spacing: 0 2px !important;
+}
+
+.semi-table-cell,
+.ant-table-cell,
+table td,
+table th {
+  border-color: transparent !important;
+  border-bottom: none !important;
+}
+
+.semi-form-field-label,
+.ant-form-item-label > label,
+label {
+  display: block !important;
+  margin-bottom: 6px !important;
+  font-weight: 500 !important;
+  color: #52525b !important;
+}
+
+.semi-button,
+.ant-btn,
+button[type="submit"] {
+  border-radius: var(--radius-md) !important;
+  transition: background-color var(--dur-fast) var(--ease-soft), box-shadow var(--dur-fast) var(--ease-soft) !important;
+}
+
+.semi-button:hover,
+.ant-btn:hover {
+  box-shadow: var(--shadow-sm) !important;
+}
+
+.semi-card,
+.ant-card {
+  border-radius: var(--radius-lg) !important;
+  border-color: var(--border) !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+
+.semi-navigation-item,
+.ant-menu-item {
+  border-radius: var(--radius-md) !important;
+}

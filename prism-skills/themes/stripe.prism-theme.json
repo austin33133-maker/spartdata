@@ -1,0 +1,23 @@
+{
+  "name": "Stripe",
+  "version": 1,
+  "mode": "light",
+  "tokens": {
+    "accent": "#635BFF",
+    "accentHover": "#7A73FF",
+    "background": "#F6F9FC",
+    "surface": "#FFFFFF",
+    "surfaceElevated": "#FFFFFF",
+    "border": "#E3E8EE",
+    "textPrimary": "#0A2540",
+    "textSecondary": "#425466",
+    "tabActive": "#FFFFFF",
+    "tabInactive": "#F6F9FC",
+    "tabHover": "#EDF2F7",
+    "toolbar": "#F6F9FC",
+    "link": "#635BFF",
+    "selection": "#635BFF22"
+  },
+  "chrome": { "frameColor": "#F6F9FC", "showAccentInTabStrip": true },
+  "meta": { "author": "Prism Design", "tags": ["designer", "light", "fintech"] }
+}
