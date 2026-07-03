@@ -28,9 +28,13 @@ export function showcaseImagePath(id: string): string {
   return `/showcase/${id}.png`;
 }
 
-/** 展示用图片 — 优先本地 /showcase/{id}.png，失败再走远程兜底 */
+export function showcaseWebpPath(id: string): string {
+  return `/showcase/${id}.webp`;
+}
+
+/** 展示用图片 — 优先 WebP，失败再 PNG / 远程兜底 */
 export function resolveShowcaseImageSrc(id: string): string {
-  return showcaseImagePath(id);
+  return showcaseWebpPath(id);
 }
 
 export function showcaseVideoPath(id: string): string {
@@ -57,7 +61,7 @@ export function getFeaturedShowcase(locale?: LocaleCode): ShowcaseEntry {
 export function showcaseToWorkItem(entry: ShowcaseEntry): WorkItem {
   return {
     id: entry.id,
-    imageUrl: showcaseImagePath(entry.id),
+    imageUrl: resolveShowcaseImageSrc(entry.id),
     fallbackImageUrl: entry.fallbackImageUrl,
     title: resolveWorkTitle(entry.id, entry.title),
     author: entry.author,
@@ -87,7 +91,7 @@ export function getShowcaseRefSeed(workId: string): string | undefined {
 
 /** Cycle showcase cover paths for seeded model cards */
 export function getShowcaseCoverPaths(count: number): string[] {
-  const base = ENTRIES.map((e) => showcaseImagePath(e.id));
+  const base = ENTRIES.map((e) => resolveShowcaseImageSrc(e.id));
   if (base.length === 0) return [];
   return Array.from({ length: count }, (_, i) => base[i % base.length]);
 }

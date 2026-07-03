@@ -27,7 +27,7 @@ interface ShowcaseMediaProps {
 
 type MediaMode = "video" | "image" | "remote" | "fallback";
 
-/** 展示 AI 视频 / 静图 — 本地 PNG → 远程兜底 → SVG 主题 */
+/** 展示 AI 视频 / 静图 — 本地 WebP → PNG → 远程兜底 → SVG 主题 */
 export function ShowcaseMedia({
   seed,
   alt,
@@ -42,16 +42,20 @@ export function ShowcaseMedia({
 }: ShowcaseMediaProps) {
   const entry = getShowcaseEntryById(seed);
   const remoteSrc = fallbackUrlProp ?? entry?.fallbackImageUrl;
-  const localImageSrc = showcaseImagePath(seed);
   const [mode, setMode] = useState<MediaMode>(() =>
     autoplayVideo ? "video" : "image"
   );
+  const [localSrc, setLocalSrc] = useState(() => resolveShowcaseImageSrc(seed));
   const wrapRef = useRef<HTMLDivElement>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
   const theme = resolveWorkTheme(seed, categoryKey);
   const title = resolveWorkTitle(seed, alt);
   const videoSrc = showcaseVideoPath(seed);
-  const imageSrc = resolveShowcaseImageSrc(seed);
+
+  useEffect(() => {
+    setLocalSrc(resolveShowcaseImageSrc(seed));
+    if (!autoplayVideo) setMode("image");
+  }, [seed, autoplayVideo]);
 
   useEffect(() => {
     if (mode !== "video" || !autoplayVideo) return;
@@ -96,7 +100,7 @@ export function ShowcaseMedia({
         <video
           ref={videoRef}
           src={videoSrc}
-          poster={imageSrc}
+          poster={localSrc || showcaseImagePath(seed)}
           muted
           loop
           playsInline
@@ -112,7 +116,7 @@ export function ShowcaseMedia({
     return (
       // eslint-disable-next-line @next/next/no-img-element
       <img
-        src={imageSrc}
+        src={localSrc}
         alt={title}
         loading="lazy"
         decoding="async"
@@ -121,7 +125,13 @@ export function ShowcaseMedia({
           "studio-media-kenburns",
           fill && "absolute inset-0 h-full w-full"
         )}
-        onError={() => setMode(remoteSrc ? "remote" : "fallback")}
+        onError={() => {
+          if (localSrc.endsWith(".webp")) {
+            setLocalSrc(showcaseImagePath(seed));
+            return;
+          }
+          setMode(remoteSrc ? "remote" : "fallback");
+        }}
       />
     );
   }

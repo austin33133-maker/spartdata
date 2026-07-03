@@ -1,4 +1,4 @@
-import { getShowcaseEntries, showcaseImagePath } from "@/lib/showcase";
+import { getShowcaseEntries, resolveShowcaseImageSrc } from "@/lib/showcase";
 
 /** Server-rendered homepage shell — real showcase thumbs paint before client JS. */
 export function StudioHomeSsrShell() {
@@ -65,7 +65,7 @@ export function StudioHomeSsrShell() {
                     >
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
-                        src={showcaseImagePath(entry.id)}
+                        src={resolveShowcaseImageSrc(entry.id)}
                         alt={entry.title}
                         loading="eager"
                         decoding="async"

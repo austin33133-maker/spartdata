@@ -2,6 +2,10 @@
 
 Spart Data 官方 Web · AI Studio（图像 / 视频 / Agent / 工作流）· 对接 Spart Data Gateway API
 
+**License:** [MIT](./LICENSE) · **Maintainer:** [austin33133@gmail.com](mailto:austin33133@gmail.com) · **Site:** https://www.spartdata.com
+
+> Agent Skills 与 Web 前端均为 Spart 原创（MIT）。发布说明见 [OPEN_SOURCE.md](./OPEN_SOURCE.md)。
+
 ## 功能
 
 - 首页 4 Tab：图片模型 / 视频特效 / 发现灵感 / 工作流

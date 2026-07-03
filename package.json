@@ -1,7 +1,7 @@
 {
   "name": "spartdata-web",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "author": "austin33133@gmail.com",
   "license": "MIT",
   "scripts": {
@@ -14,7 +14,8 @@
     "verify:design-tokens": "node scripts/verify-design-tokens.mjs",
     "compare:i18n-keys": "node scripts/compare-i18n-keys.mjs",
     "expire:pt-lots": "node scripts/expire-pt-lots.mjs",
-    "skills:export": "node scripts/export-agent-skills.mjs"
+    "skills:export": "node scripts/export-agent-skills.mjs",
+    "showcase:optimize": "node scripts/optimize-showcase.mjs"
   },
   "dependencies": {
     "clsx": "^2.1.1",
@@ -33,6 +34,7 @@
     "gifenc": "^1.0.3",
     "pngjs": "^7.0.0",
     "postcss": "^8.4.49",
+    "sharp": "^0.35.3",
     "tailwindcss": "^3.4.15",
     "tsx": "^4.22.4",
     "typescript": "^5.6.0"

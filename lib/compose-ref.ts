@@ -28,7 +28,7 @@ export function storeComposeEndRefFromFile(file: File): Promise<void> {
 /** 灵感作品参考图 — 一键同款链路写入 sessionStorage */
 export async function storeComposeRefFromShowcaseWork(workId: string): Promise<boolean> {
   if (typeof window === "undefined") return false;
-  const url = `/showcase/${workId}.png`;
+  const url = `/showcase/${workId}.webp`;
   try {
     const res = await fetch(url);
     if (!res.ok) return false;
