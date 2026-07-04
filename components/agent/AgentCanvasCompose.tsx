@@ -5,11 +5,12 @@ import { ArrowUp, Bot, ChevronDown, ImagePlus, Plus, Receipt, Square } from "luc
 import { useAuth } from "@/lib/auth-context";
 import { useAuthModal } from "@/lib/auth-modal-context";
 import { useComposeSkillMentions } from "@/lib/use-compose-skill-mentions";
+import { useTranslations } from "@/lib/i18n";
 import type { AgentSkillEntry } from "@/lib/agent-skills-catalog";
 
 const AGENTS = [
-  { id: "visual", label: "视觉导演", mode: "image" as const },
-  { id: "video", label: "影像导演", mode: "video" as const },
+  { id: "visual", labelKey: "imageExpertTitle" as const, mode: "image" as const },
+  { id: "video", labelKey: "videoExpertTitle" as const, mode: "video" as const },
 ];
 
 export function AgentCanvasCompose({
@@ -35,6 +36,7 @@ export function AgentCanvasCompose({
 }) {
   const { isLoggedIn } = useAuth();
   const { openAuth } = useAuthModal();
+  const { t } = useTranslations();
   const [agentOpen, setAgentOpen] = useState(false);
   const agent = AGENTS.find((a) => a.mode === mode) ?? AGENTS[0];
 
@@ -57,7 +59,7 @@ export function AgentCanvasCompose({
         <textarea
           value={prompt}
           onChange={(e) => handleChange(e.target.value)}
-          placeholder="可以向我提问或布置创作任务，输入 @ 使用 skill"
+          placeholder={t.agent.composePlaceholder}
           rows={2}
           className="agent-compose-input"
           onKeyDown={(e) => {
@@ -97,7 +99,7 @@ export function AgentCanvasCompose({
               onClick={() => setAgentOpen((v) => !v)}
             >
               <Bot className="h-3.5 w-3.5" />
-              {agent.label}
+              {t.agent[agent.labelKey]}
               <ChevronDown className="h-3 w-3 opacity-50" />
             </button>
             {agentOpen && (
@@ -112,7 +114,7 @@ export function AgentCanvasCompose({
                       onModeChange?.(a.mode);
                     }}
                   >
-                    {a.label}
+                    {t.agent[a.labelKey]}
                   </button>
                 ))}
               </div>

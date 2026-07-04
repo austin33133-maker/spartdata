@@ -68,8 +68,7 @@ export function composeModeSubmitUrl(
     if (extras?.model) params.set("modelid", extras.model);
     if (extras?.ref) params.set("ref", "1");
     if (extras?.aspect) params.set("ratio", `${extras.aspect} | 1`);
-    if (q) params.set("autostart", "1");
-    return `/ai-tool/image-generator?${params.toString()}`;
+    return `/generate?${params.toString()}`;
   }
 
   if (mode === "video") {
@@ -87,9 +86,10 @@ export function composeModeSubmitUrl(
 
   if (mode === "text") {
     if (!q) return null;
-    const params = new URLSearchParams({ tab: "chat", prompt: q });
+    const params = new URLSearchParams();
+    if (q) params.set("prompt", q);
     if (extras?.chatModel) params.set("chatModel", extras.chatModel);
-    return `/ai-tool/image-generator?${params.toString()}`;
+    return `/chat?${params.toString()}`;
   }
 
   if (mode === "avatar") {

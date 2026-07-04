@@ -19,10 +19,9 @@ import {
 } from "@/lib/compose-modes";
 
 import { cn } from "@/lib/utils";
+import { useTranslations } from "@/lib/i18n";
 
-
-
-const MENU_EST_HEIGHT = 220;
+const MENU_EST_HEIGHT = 220;;
 
 
 
@@ -59,7 +58,7 @@ export function ComposeModePicker({
   preferPlacement?: "auto" | "up" | "down";
 
 }) {
-
+  const { t } = useTranslations();
   const [open, setOpen] = useState(false);
 
   const [placement, setPlacement] = useState<"up" | "down">("up");
@@ -262,7 +261,7 @@ export function ComposeModePicker({
 
               <ModeIcon className="h-4 w-4 shrink-0" strokeWidth={1.6} />
 
-              <span className="flex-1 text-left">{mode.label}</span>
+              <span className="flex-1 text-left">{t.composeModes[mode.id]}</span>
 
               {active && <Check className="h-4 w-4 shrink-0 text-hermes" />}
 
@@ -308,7 +307,7 @@ export function ComposeModePicker({
 
         <Icon className="h-4 w-4 shrink-0" strokeWidth={1.6} />
 
-        <span className="min-w-0 truncate">{current.label}</span>
+        <span className="min-w-0 truncate">{t.composeModes[current.id]}</span>
 
         <ChevronDown
 

@@ -120,7 +120,7 @@ export function ComposeLlmPicker({
           {groups.map(([brand, brandModels]) => (
             <div key={brand} className="studio-compose-llm-brand-block">
               <p className="studio-compose-llm-brand-label">{brand}</p>
-              <div className="flex flex-wrap gap-1.5">
+              <div className="flex flex-col gap-1">
                 {brandModels.map((model) => {
                   const active = model.id === modelId;
                   return (

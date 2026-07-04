@@ -19,8 +19,11 @@ if (-not (Test-Path $GhExe)) {
   $GhExe = "$dir\bin\gh.exe"
 }
 
-& $GhExe auth status 2>$null
-if ($LASTEXITCODE -ne 0) {
+$authOk = $false
+& $GhExe auth status *>$null
+if ($LASTEXITCODE -eq 0) { $authOk = $true }
+
+if (-not $authOk) {
   Write-Host "Log in to GitHub (browser opens). Use account for austin33133@gmail.com"
   & $GhExe auth login -h github.com -p https -w
 }

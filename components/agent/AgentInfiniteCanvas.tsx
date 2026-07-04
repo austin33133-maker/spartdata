@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { Type } from "lucide-react";
 import { useCallback } from "react";
 import type { CanvasNode, CanvasViewport } from "@/lib/agent-canvas-nodes";
 import type { CanvasTool } from "@/lib/use-agent-canvas-viewport";
@@ -91,15 +92,21 @@ export function AgentInfiniteCanvas({
             {node.type === "image" && node.src ? (
               <Image
                 src={node.src}
-                alt={node.label ?? "画布图片"}
+                alt={node.label ?? "canvas image"}
                 fill
                 unoptimized
                 className="object-contain p-1"
                 draggable={false}
               />
+            ) : node.type === "text" ? (
+              <div className="agent-canvas-node-text flex h-full flex-col items-center justify-center gap-1 px-4 py-3 text-center">
+                <Type className="h-4 w-4 text-slate-400" aria-hidden />
+                <p className="text-[13px] font-medium leading-snug text-ink">{node.label ?? "Text"}</p>
+                <p className="text-[10px] text-slate-400">Text layer</p>
+              </div>
             ) : (
               <div className="flex h-full items-center justify-center px-3 text-center text-[13px] text-slate-600">
-                {node.label ?? "文本图层"}
+                {node.label ?? "Layer"}
               </div>
             )}
           </div>

@@ -16,6 +16,7 @@ import { createImageNode, createTextNode, DEFAULT_CANVAS_VIEWPORT, seedCanvasNod
 import { artboardSizeFromAspect, fitViewportToNode } from "./canvas-aesthetics";
 import { parseCanvasEntrySource, type CanvasEntrySource } from "./canvas-entry";
 import { skillMentionInText } from "./use-compose-skill-mentions";
+import { upsertCanvasHistory } from "./agent-chat-history";
 import { generateImage } from "./api";
 import { DEFAULT_IMAGE_MODEL } from "./creation-models";
 import { useAuth } from "./auth-context";
@@ -88,6 +89,10 @@ function loadSession(id: string): CanvasSession | null {
 
 function saveSession(session: CanvasSession) {
   sessionStorage.setItem(`${STORAGE_PREFIX}${session.id}`, JSON.stringify(session));
+  upsertCanvasHistory(session);
+  if (typeof window !== "undefined") {
+    window.dispatchEvent(new Event("spart:canvas-history"));
+  }
 }
 
 function parseRatioSize(ratio?: string): { w: number; h: number } {

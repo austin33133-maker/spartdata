@@ -505,6 +505,27 @@ export interface Translation {
     skillsLabel: string;
     chatAria: string;
   };
+  composeModes: {
+    agent: string;
+    image: string;
+    video: string;
+    text: string;
+    avatar: string;
+  };
+  agentCanvas: {
+    historyTitle: string;
+    newChat: string;
+    historyEmpty: string;
+    deleteChat: string;
+    modeImage: string;
+    modeVideo: string;
+    skillsTagline: string;
+    textLayerHint: string;
+    textToolLabel: string;
+    selectToolLabel: string;
+    handToolLabel: string;
+    uploadToolLabel: string;
+  };
   skillsPage: {
     badge: string;
     title: string;

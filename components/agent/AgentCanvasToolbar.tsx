@@ -12,6 +12,7 @@ import {
   ZoomOut,
 } from "lucide-react";
 import type { CanvasTool } from "@/lib/use-agent-canvas-viewport";
+import { useTranslations } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
 
 /** Spart 画布工具栏 — 行业通用工具集，Spart 原创样式 */
@@ -36,11 +37,12 @@ export function AgentCanvasToolbar({
   onToggleChat: () => void;
   onUpload: () => void;
 }) {
+  const { t } = useTranslations();
   const tools: { id: CanvasTool | "upload"; icon: typeof MousePointer2; label: string }[] = [
-    { id: "select", icon: MousePointer2, label: "选择" },
-    { id: "hand", icon: Hand, label: "抓手" },
-    { id: "upload", icon: Upload, label: "上传" },
-    { id: "text", icon: Type, label: "文字" },
+    { id: "select", icon: MousePointer2, label: t.agentCanvas.selectToolLabel },
+    { id: "hand", icon: Hand, label: t.agentCanvas.handToolLabel },
+    { id: "upload", icon: Upload, label: t.agentCanvas.uploadToolLabel },
+    { id: "text", icon: Type, label: t.agentCanvas.textToolLabel },
   ];
 
   return (

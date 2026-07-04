@@ -171,6 +171,8 @@ export const es: Translation = {
   common: { loading: "Cargando…" },
   adminNav: en.adminNav,
   agent: en.agent,
+  composeModes: en.composeModes,
+  agentCanvas: en.agentCanvas,
   skillsPage: en.skillsPage,
   compose: en.compose,
   ui: en.ui,

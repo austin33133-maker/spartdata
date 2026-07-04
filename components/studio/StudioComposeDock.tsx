@@ -143,14 +143,15 @@ function StudioComposeDockView({
               />
             </div>
 
-            <div className="studio-compose-toolbar">
-              <div className="flex w-full flex-wrap items-center gap-1">
-                <ComposeModePicker
-                  value={form.composeMode}
-                  onChange={form.setComposeMode}
-                  triggerClassName={minimalBrowseAgent ? "studio-home-compose-agent" : undefined}
-                />
+            <div className="studio-compose-toolbar studio-compose-toolbar-stack">
+              <ComposeModePicker
+                value={form.composeMode}
+                onChange={form.setComposeMode}
+                triggerClassName={minimalBrowseAgent ? "studio-home-compose-agent" : undefined}
+                className="w-full"
+              />
 
+              <div className="flex w-full flex-wrap items-center gap-2">
                 {minimalBrowseAgent ? (
                   <>
                     <button

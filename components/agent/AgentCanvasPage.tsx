@@ -21,6 +21,7 @@ import { AgentInfiniteCanvas } from "./AgentInfiniteCanvas";
 
 import { AgentCanvasToolbar } from "./AgentCanvasToolbar";
 
+import { AgentChatHistoryRail } from "./AgentChatHistoryRail";
 import { AgentChatPanel } from "./AgentChatPanel";
 
 import { useAgentCanvasSession } from "@/lib/use-agent-canvas";
@@ -269,6 +270,8 @@ function AgentCanvasInner() {
 
 
       <div className="agent-canvas-body">
+
+        <AgentChatHistoryRail activeSessionId={session.id} className="hidden xl:flex" />
 
         <aside className="agent-agent-column" aria-label="Agent 侧栏">
 

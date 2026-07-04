@@ -1,6 +1,6 @@
 import { redirect } from "next/navigation";
 
-/** Legacy URL — unified with Studio image generator. */
+/** Legacy URL — unified with dedicated text chat page. */
 export default function ConsoleChatRedirectPage() {
-  redirect("/ai-tool/image-generator");
+  redirect("/chat");
 }

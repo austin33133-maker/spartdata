@@ -22,13 +22,12 @@ export const STUDIO_NAV: StudioNavItem[] = [
   },
   {
     id: "create",
-    href: "/ai-tool/image-generator",
-    labelKey: "imageGen",
+    href: "/generate",
+    labelKey: "webui",
     icon: ImageIcon,
     match: (p) =>
-      p.startsWith("/ai-tool") ||
       p.startsWith("/generate") ||
-      p === "/",
+      p.startsWith("/ai-tool/image-generator"),
   },
   {
     id: "agent",

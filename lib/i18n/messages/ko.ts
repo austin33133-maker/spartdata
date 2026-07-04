@@ -171,6 +171,8 @@ export const ko: Translation = {
   common: { loading: "로딩 중…" },
   adminNav: en.adminNav,
   agent: en.agent,
+  composeModes: en.composeModes,
+  agentCanvas: en.agentCanvas,
   skillsPage: en.skillsPage,
   compose: en.compose,
   ui: en.ui,

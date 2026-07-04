@@ -92,7 +92,7 @@ export function ChatWaterfallPanel({
               <p className="mb-1.5 px-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
                 {brand}
               </p>
-              <div className="flex flex-wrap gap-1.5">
+              <div className="flex flex-col gap-1">
                 {models.map((model) => {
                   const active = chatModelId === model.id;
                   return (

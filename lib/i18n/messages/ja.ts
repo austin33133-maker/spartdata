@@ -195,6 +195,8 @@ export const ja: Translation = {
     skillsLabel: "Skills",
     chatAria: "Agent 会話",
   },
+  composeModes: en.composeModes,
+  agentCanvas: en.agentCanvas,
   skillsPage: {
     badge: "Agent Skills",
     title: "Spart 専門 Skill {count} 種",
